@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-12-03 16:02:42",
+  "generated_at": "2026-12-04 06:32:39",
   "summary": {
     "total": 3000,
-    "reported": 2119,
-    "pending": 881,
+    "reported": 2100,
+    "pending": 900,
     "by_result": {
-      "Beat": 647,
-      "Miss": 469,
-      "Meet": 71,
-      "예정": 881,
-      "실제치 발표": 932
+      "Beat": 629,
+      "Miss": 464,
+      "예정": 900,
+      "Meet": 72,
+      "실제치 발표": 935
     },
     "dates": [
+      "2026-12-04",
       "2026-12-03",
       "2026-12-02",
       "2026-12-01",
@@ -36,9 +37,594 @@
       "2026-11-10",
       "2026-11-09"
     ],
-    "latest_collected_at": "2026-12-03T16:00:29.146299+09:00"
+    "latest_collected_at": "2026-12-04T06:30:29.873278+09:00"
   },
   "rows": [
+    {
+      "event_date": "2026-12-04",
+      "ticker": "BF-B",
+      "company": "Brown-Forman Corporation",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "0.46",
+      "eps_actual": "0.48",
+      "eps_surprise_pct": "+3.82",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "13.66B",
+      "url": "https://finance.yahoo.com/quote/BF-B",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "DG",
+      "company": "Dollar General Corporation",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "1.41",
+      "eps_actual": "1.49",
+      "eps_surprise_pct": "+5.35",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "29.63B",
+      "url": "https://finance.yahoo.com/quote/DG",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "DOO",
+      "company": "BRP Inc.",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "0.76",
+      "eps_actual": "0.84",
+      "eps_surprise_pct": "+10.6",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "4.04B",
+      "url": "https://finance.yahoo.com/quote/DOO",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "KR",
+      "company": "The Kroger Co.",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "1.16",
+      "eps_actual": "1.23",
+      "eps_surprise_pct": "+5.72",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "40.16B",
+      "url": "https://finance.yahoo.com/quote/KR",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "PVH",
+      "company": "PVH Corp.",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "2.62",
+      "eps_actual": "2.87",
+      "eps_surprise_pct": "+9.64",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "4.58B",
+      "url": "https://finance.yahoo.com/quote/PVH",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "SAIC",
+      "company": "Science Applications International Corporation",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "2.34",
+      "eps_actual": "3.07",
+      "eps_surprise_pct": "+31.11",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "7.05B",
+      "url": "https://finance.yahoo.com/quote/SAIC",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "HRL",
+      "company": "Hormel Foods Corporation",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "0.37",
+      "eps_actual": "0.34",
+      "eps_surprise_pct": "-8.7",
+      "result_status": "Miss",
+      "next_day_change_pct": "",
+      "market_cap": "10.73B",
+      "url": "https://finance.yahoo.com/quote/HRL",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "RY",
+      "company": "Royal Bank of Canada",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "4.15",
+      "eps_actual": "4.13",
+      "eps_surprise_pct": "-0.5",
+      "result_status": "Miss",
+      "next_day_change_pct": "",
+      "market_cap": "259.61B",
+      "url": "https://finance.yahoo.com/quote/RY",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "TD",
+      "company": "The Toronto-Dominion Bank",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "2.49",
+      "eps_actual": "2.44",
+      "eps_surprise_pct": "-2.18",
+      "result_status": "Miss",
+      "next_day_change_pct": "",
+      "market_cap": "183.49B",
+      "url": "https://finance.yahoo.com/quote/TD",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "AAME",
+      "company": "Atlantic American Corporation",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$25,904,556",
+      "url": "https://www.nasdaq.com/market-activity/stocks/aame/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "AGX",
+      "company": "Argan, Inc.",
+      "event_name": "Q3 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "3.2",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "4.43B",
+      "url": "https://finance.yahoo.com/quote/AGX",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "AREC",
+      "company": "American Resources Corporation",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-0.08",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$161,570,656",
+      "url": "https://www.nasdaq.com/market-activity/stocks/arec/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "CELU",
+      "company": "Celularity Inc.",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$22,595,408",
+      "url": "https://www.nasdaq.com/market-activity/stocks/celu/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "CMCM",
+      "company": "Cheetah Mobile Inc.",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$64,845,744",
+      "url": "https://www.nasdaq.com/market-activity/stocks/cmcm/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "COO",
+      "company": "The Cooper Companies, Inc.",
+      "event_name": "Q4 2026 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "1.07",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "10.97B",
+      "url": "https://finance.yahoo.com/quote/COO",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "DOCU",
+      "company": "DocuSign, Inc.",
+      "event_name": "Q3 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "1.18",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "14.39B",
+      "url": "https://finance.yahoo.com/quote/DOCU",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "ENLV",
+      "company": "Enlivex Ltd.",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$2,486,002",
+      "url": "https://www.nasdaq.com/market-activity/stocks/enlv/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "GSHD",
+      "company": "Goosehead Insurance, Inc.",
+      "event_name": "Q3 2026 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "0.53",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "1.04B",
+      "url": "https://finance.yahoo.com/quote/GSHD",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "GWRE",
+      "company": "Guidewire Software, Inc.",
+      "event_name": "Q1 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "0.72",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "12.55B",
+      "url": "https://finance.yahoo.com/quote/GWRE",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "IDT",
+      "company": "IDT Corporation",
+      "event_name": "Q1 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "1.03",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "1.83B",
+      "url": "https://finance.yahoo.com/quote/IDT",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "IOT",
+      "company": "Samsara Inc.",
+      "event_name": "Q3 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "0.19",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "24.59B",
+      "url": "https://finance.yahoo.com/quote/IOT",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "JFIN",
+      "company": "Jiayin Group Inc.",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$63,318,752",
+      "url": "https://www.nasdaq.com/market-activity/stocks/jfin/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "KEN",
+      "company": "Kenon Holdings Ltd.",
+      "event_name": "Q3 2026 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "3.36B",
+      "url": "https://finance.yahoo.com/quote/KEN",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "KNOP",
+      "company": "KNOT Offshore Partners LP",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "0.06",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$321,119,648",
+      "url": "https://www.nasdaq.com/market-activity/stocks/knop/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "NORD",
+      "company": "Nordicus Partners Corporation",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$47,372,608",
+      "url": "https://www.nasdaq.com/market-activity/stocks/nord/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "PATH",
+      "company": "UiPath, Inc.",
+      "event_name": "Q3 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "0.19",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "5.95B",
+      "url": "https://finance.yahoo.com/quote/PATH",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "PD",
+      "company": "PagerDuty, Inc.",
+      "event_name": "Q3 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "0.36",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "1.16B",
+      "url": "https://finance.yahoo.com/quote/PD",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "PVL",
+      "company": "Permianville Royalty Trust",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$62,700,000",
+      "url": "https://www.nasdaq.com/market-activity/stocks/pvl/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "S",
+      "company": "SentinelOne, Inc.",
+      "event_name": "Q3 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "0.09",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "9.24B",
+      "url": "https://finance.yahoo.com/quote/S",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "SCLX",
+      "company": "Scilex Holding Company",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$13,588,800",
+      "url": "https://www.nasdaq.com/market-activity/stocks/sclx/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "SIDU",
+      "company": "Sidus Space, Inc.",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$126,531,656",
+      "url": "https://www.nasdaq.com/market-activity/stocks/sidu/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "TORO",
+      "company": "Toro Corp.",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$116,119,352",
+      "url": "https://www.nasdaq.com/market-activity/stocks/toro/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "TOUR",
+      "company": "Tuniu Corporation",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "$40,195,900",
+      "url": "https://www.nasdaq.com/market-activity/stocks/tour/earnings",
+      "collected_at": "2026-12-04T06:30:29.873278+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "TTAN",
+      "company": "ServiceTitan, Inc.",
+      "event_name": "Q3 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "0.26",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "6.88B",
+      "url": "https://finance.yahoo.com/quote/TTAN",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "ULTA",
+      "company": "Ulta Beauty, Inc.",
+      "event_name": "Q3 2026 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "4.6",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "27.25B",
+      "url": "https://finance.yahoo.com/quote/ULTA",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "VEEV",
+      "company": "Veeva Systems Inc.",
+      "event_name": "Q3 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "2.34",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "43.53B",
+      "url": "https://finance.yahoo.com/quote/VEEV",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "VSXY",
+      "company": "Victoria's Secret & Co.",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "0.05",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-100",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "5.55B",
+      "url": "https://finance.yahoo.com/quote/VSXY",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-04",
+      "ticker": "WLTH",
+      "company": "Wealthfront Corporation",
+      "event_name": "Q3 2027 Earnings Announcement",
+      "earnings_call_time": "AMC",
+      "eps_estimate": "0.16",
+      "eps_actual": "-",
+      "eps_surprise_pct": "-",
+      "result_status": "예정",
+      "next_day_change_pct": "",
+      "market_cap": "1.49B",
+      "url": "https://finance.yahoo.com/quote/WLTH",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
+    {
+      "event_date": "2026-12-03",
+      "ticker": "BF-B",
+      "company": "Brown-Forman Corporation",
+      "event_name": "-",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "0.46",
+      "eps_actual": "0.48",
+      "eps_surprise_pct": "+3.82",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "13.66B",
+      "url": "https://finance.yahoo.com/quote/BF-B",
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
+    },
     {
       "event_date": "2026-12-03",
       "ticker": "BMO",
@@ -86,6 +672,51 @@
     },
     {
       "event_date": "2026-12-03",
+      "ticker": "DG",
+      "company": "Dollar General Corporation",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "1.41",
+      "eps_actual": "1.49",
+      "eps_surprise_pct": "+5.35",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "$29,412,630,500",
+      "url": "https://www.nasdaq.com/market-activity/stocks/dg/earnings",
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
+    },
+    {
+      "event_date": "2026-12-03",
+      "ticker": "DOO",
+      "company": "BRP Inc.",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "0.56",
+      "eps_actual": "0.84",
+      "eps_surprise_pct": "+10.6",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "$4,419,335,700",
+      "url": "https://www.nasdaq.com/market-activity/stocks/doo/earnings",
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
+    },
+    {
+      "event_date": "2026-12-03",
+      "ticker": "KR",
+      "company": "Kroger Company (The)",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "1.16",
+      "eps_actual": "1.23",
+      "eps_surprise_pct": "+5.72",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "$39,534,006,000",
+      "url": "https://www.nasdaq.com/market-activity/stocks/kr/earnings",
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
+    },
+    {
+      "event_date": "2026-12-03",
       "ticker": "M",
       "company": "Macy's, Inc.",
       "event_name": "-",
@@ -98,6 +729,36 @@
       "market_cap": "5.48B",
       "url": "https://finance.yahoo.com/quote/M",
       "collected_at": "2026-12-03T06:30:25.815187+09:00"
+    },
+    {
+      "event_date": "2026-12-03",
+      "ticker": "PVH",
+      "company": "PVH Corp.",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "2.60",
+      "eps_actual": "2.87",
+      "eps_surprise_pct": "+9.64",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "$4,354,950,100",
+      "url": "https://www.nasdaq.com/market-activity/stocks/pvh/earnings",
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
+    },
+    {
+      "event_date": "2026-12-03",
+      "ticker": "SAIC",
+      "company": "Science Applications International Corporation",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "2.33",
+      "eps_actual": "3.07",
+      "eps_surprise_pct": "+31.11",
+      "result_status": "Beat",
+      "next_day_change_pct": "",
+      "market_cap": "$6,285,064,200",
+      "url": "https://www.nasdaq.com/market-activity/stocks/saic/earnings",
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -146,6 +807,36 @@
     },
     {
       "event_date": "2026-12-03",
+      "ticker": "HRL",
+      "company": "Hormel Foods Corporation",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "0.38",
+      "eps_actual": "0.34",
+      "eps_surprise_pct": "-8.7",
+      "result_status": "Miss",
+      "next_day_change_pct": "",
+      "market_cap": "$12,146,242,600",
+      "url": "https://www.nasdaq.com/market-activity/stocks/hrl/earnings",
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
+    },
+    {
+      "event_date": "2026-12-03",
+      "ticker": "RY",
+      "company": "Royal Bank Of Canada",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "2.94",
+      "eps_actual": "4.13",
+      "eps_surprise_pct": "-0.5",
+      "result_status": "Miss",
+      "next_day_change_pct": "",
+      "market_cap": "$260,831,789,000",
+      "url": "https://www.nasdaq.com/market-activity/stocks/ry/earnings",
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
+    },
+    {
+      "event_date": "2026-12-03",
       "ticker": "SY",
       "company": "So-Young International Inc.",
       "event_name": "-",
@@ -158,6 +849,21 @@
       "market_cap": "218.33M",
       "url": "https://finance.yahoo.com/quote/SY",
       "collected_at": "2026-12-03T06:30:25.815187+09:00"
+    },
+    {
+      "event_date": "2026-12-03",
+      "ticker": "TD",
+      "company": "Toronto Dominion Bank (The)",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "BMO",
+      "eps_estimate": "1.76",
+      "eps_actual": "2.44",
+      "eps_surprise_pct": "-2.18",
+      "result_status": "Miss",
+      "next_day_change_pct": "",
+      "market_cap": "$191,584,944,000",
+      "url": "https://www.nasdaq.com/market-activity/stocks/td/earnings",
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -200,9 +906,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$4,336,904,700",
+      "market_cap": "$4,491,513,900",
       "url": "https://www.nasdaq.com/market-activity/stocks/agx/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -245,9 +951,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$330,404,576",
+      "market_cap": "$331,143,712",
       "url": "https://www.nasdaq.com/market-activity/stocks/bbw/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -262,21 +968,6 @@
       "next_day_change_pct": "",
       "market_cap": "13.69B",
       "url": "https://finance.yahoo.com/quote/BF-A",
-      "collected_at": "2026-12-03T16:00:24.707610+09:00"
-    },
-    {
-      "event_date": "2026-12-03",
-      "ticker": "BF-B",
-      "company": "Brown-Forman Corporation",
-      "event_name": "Q2 2027 Earnings Announcement",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "0.46",
-      "eps_actual": "-",
-      "eps_surprise_pct": "-",
-      "result_status": "예정",
-      "next_day_change_pct": "",
-      "market_cap": "13.36B",
-      "url": "https://finance.yahoo.com/quote/BF-B",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
     },
     {
@@ -305,9 +996,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$13,476,843,500",
+      "market_cap": "$13,687,920,600",
       "url": "https://www.nasdaq.com/market-activity/stocks/bf.b/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -335,9 +1026,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$24,826,296",
+      "market_cap": "$25,029,316",
       "url": "https://www.nasdaq.com/market-activity/stocks/bzai/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -350,9 +1041,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$369,893,344",
+      "market_cap": "$364,372,544",
       "url": "https://www.nasdaq.com/market-activity/stocks/cal/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -365,9 +1056,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$256,957,600",
+      "market_cap": "$237,893,872",
       "url": "https://www.nasdaq.com/market-activity/stocks/chpt/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -380,9 +1071,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$93,759,799,000",
+      "market_cap": "$95,649,210,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/cm/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -395,9 +1086,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$11,162,116,100",
+      "market_cap": "$11,321,845,800",
       "url": "https://www.nasdaq.com/market-activity/stocks/coo/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -425,9 +1116,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$359,428,640",
+      "market_cap": "$372,313,824",
       "url": "https://www.nasdaq.com/market-activity/stocks/csiq/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -440,9 +1131,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$233,343,472",
+      "market_cap": "$232,346,288",
       "url": "https://www.nasdaq.com/market-activity/stocks/curv/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -461,21 +1152,6 @@
     },
     {
       "event_date": "2026-12-03",
-      "ticker": "DG",
-      "company": "Dollar General Corporation",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "1.40",
-      "eps_actual": "-",
-      "eps_surprise_pct": "-",
-      "result_status": "예정",
-      "next_day_change_pct": "",
-      "market_cap": "$29,657,516,000",
-      "url": "https://www.nasdaq.com/market-activity/stocks/dg/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
-    },
-    {
-      "event_date": "2026-12-03",
       "ticker": "DOCU",
       "company": "DocuSign, Inc.",
       "event_name": "Earnings Oct/2026",
@@ -485,24 +1161,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$14,546,617,300",
+      "market_cap": "$15,157,788,700",
       "url": "https://www.nasdaq.com/market-activity/stocks/docu/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
-    },
-    {
-      "event_date": "2026-12-03",
-      "ticker": "DOO",
-      "company": "BRP Inc.",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "0.56",
-      "eps_actual": "-",
-      "eps_surprise_pct": "-",
-      "result_status": "예정",
-      "next_day_change_pct": "",
-      "market_cap": "$4,372,498,900",
-      "url": "https://www.nasdaq.com/market-activity/stocks/doo/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -515,9 +1176,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$96,270,560",
+      "market_cap": "$95,063,408",
       "url": "https://www.nasdaq.com/market-activity/stocks/doyu/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -575,9 +1236,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$7,069,634",
+      "market_cap": "$7,079,732",
       "url": "https://www.nasdaq.com/market-activity/stocks/dtss/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -635,9 +1296,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$311,403,968",
+      "market_cap": "$307,833,312",
       "url": "https://www.nasdaq.com/market-activity/stocks/gco/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -650,9 +1311,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "1B",
+      "market_cap": "1.04B",
       "url": "https://finance.yahoo.com/quote/GSHD",
-      "collected_at": "2026-12-03T06:30:25.815187+09:00"
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -665,9 +1326,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$12,617,783,300",
+      "market_cap": "$12,642,573,300",
       "url": "https://www.nasdaq.com/market-activity/stocks/gwre/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -680,24 +1341,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$513,623,328",
+      "market_cap": "$499,677,184",
       "url": "https://www.nasdaq.com/market-activity/stocks/hov/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
-    },
-    {
-      "event_date": "2026-12-03",
-      "ticker": "HRL",
-      "company": "Hormel Foods Corporation",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "0.38",
-      "eps_actual": "-",
-      "eps_surprise_pct": "-",
-      "result_status": "예정",
-      "next_day_change_pct": "",
-      "market_cap": "$12,217,787,400",
-      "url": "https://www.nasdaq.com/market-activity/stocks/hrl/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -710,9 +1356,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$1,371,673,220",
+      "market_cap": "$1,341,708,030",
       "url": "https://www.nasdaq.com/market-activity/stocks/hubg/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -725,9 +1371,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$147,223,184",
+      "market_cap": "$148,163,904",
       "url": "https://www.nasdaq.com/market-activity/stocks/huck/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -740,9 +1386,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$135,276,848",
+      "market_cap": "$118,379,320",
       "url": "https://www.nasdaq.com/market-activity/stocks/icg/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -755,9 +1401,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$1,801,869,950",
+      "market_cap": "$1,848,842,750",
       "url": "https://www.nasdaq.com/market-activity/stocks/idt/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -770,9 +1416,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$23,711,154,200",
+      "market_cap": "$24,156,215,300",
       "url": "https://www.nasdaq.com/market-activity/stocks/iot/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -785,9 +1431,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$1,427,529",
+      "market_cap": "$1,347,667",
       "url": "https://www.nasdaq.com/market-activity/stocks/itp/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -800,24 +1446,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "3.21B",
+      "market_cap": "3.36B",
       "url": "https://finance.yahoo.com/quote/KEN",
-      "collected_at": "2026-12-03T16:00:24.707610+09:00"
-    },
-    {
-      "event_date": "2026-12-03",
-      "ticker": "KR",
-      "company": "Kroger Company (The)",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "1.17",
-      "eps_actual": "-",
-      "eps_surprise_pct": "-",
-      "result_status": "예정",
-      "next_day_change_pct": "",
-      "market_cap": "$39,161,938,000",
-      "url": "https://www.nasdaq.com/market-activity/stocks/kr/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:25.792422+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -830,9 +1461,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$269,442,688",
+      "market_cap": "$263,829,296",
       "url": "https://www.nasdaq.com/market-activity/stocks/le/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -845,9 +1476,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$88,491,304",
+      "market_cap": "$87,436,656",
       "url": "https://www.nasdaq.com/market-activity/stocks/lx/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -890,9 +1521,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$22,660,940",
+      "market_cap": "$24,489,368",
       "url": "https://www.nasdaq.com/market-activity/stocks/mny/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -905,9 +1536,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$4,121,702",
+      "market_cap": "$4,463,298",
       "url": "https://www.nasdaq.com/market-activity/stocks/mtr/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -935,9 +1566,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$6,394,576,900",
+      "market_cap": "$6,201,749,500",
       "url": "https://www.nasdaq.com/market-activity/stocks/path/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -950,9 +1581,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$1,156,939,650",
+      "market_cap": "$1,175,815,550",
       "url": "https://www.nasdaq.com/market-activity/stocks/pd/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -980,24 +1611,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$11,988,112",
+      "market_cap": "$11,922,417",
       "url": "https://www.nasdaq.com/market-activity/stocks/prt/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
-    },
-    {
-      "event_date": "2026-12-03",
-      "ticker": "PVH",
-      "company": "PVH Corp.",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "2.60",
-      "eps_actual": "-",
-      "eps_surprise_pct": "-",
-      "result_status": "예정",
-      "next_day_change_pct": "",
-      "market_cap": "$4,488,749,600",
-      "url": "https://www.nasdaq.com/market-activity/stocks/pvh/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1010,9 +1626,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$700,919,490",
+      "market_cap": "$736,130,500",
       "url": "https://www.nasdaq.com/market-activity/stocks/quit/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1031,21 +1647,6 @@
     },
     {
       "event_date": "2026-12-03",
-      "ticker": "RY",
-      "company": "Royal Bank Of Canada",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "2.94",
-      "eps_actual": "-",
-      "eps_surprise_pct": "-",
-      "result_status": "예정",
-      "next_day_change_pct": "",
-      "market_cap": "$256,750,928,000",
-      "url": "https://www.nasdaq.com/market-activity/stocks/ry/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
-    },
-    {
-      "event_date": "2026-12-03",
       "ticker": "S",
       "company": "SentinelOne, Inc.",
       "event_name": "Earnings Oct/2026",
@@ -1055,24 +1656,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$9,038,835,700",
+      "market_cap": "$8,920,499,200",
       "url": "https://www.nasdaq.com/market-activity/stocks/s/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
-    },
-    {
-      "event_date": "2026-12-03",
-      "ticker": "SAIC",
-      "company": "Science Applications International Corporation",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "2.33",
-      "eps_actual": "-",
-      "eps_surprise_pct": "-",
-      "result_status": "예정",
-      "next_day_change_pct": "",
-      "market_cap": "$6,192,051,700",
-      "url": "https://www.nasdaq.com/market-activity/stocks/saic/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1085,9 +1671,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$2,944,430",
+      "market_cap": "$2,651,291",
       "url": "https://www.nasdaq.com/market-activity/stocks/segg/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1100,9 +1686,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$18,915,844",
+      "market_cap": "$18,677,608",
       "url": "https://www.nasdaq.com/market-activity/stocks/shph/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1130,24 +1716,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$843,573,250",
+      "market_cap": "$851,648,320",
       "url": "https://www.nasdaq.com/market-activity/stocks/swbi/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
-    },
-    {
-      "event_date": "2026-12-03",
-      "ticker": "TD",
-      "company": "Toronto Dominion Bank (The)",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "1.76",
-      "eps_actual": "-",
-      "eps_surprise_pct": "-",
-      "result_status": "예정",
-      "next_day_change_pct": "",
-      "market_cap": "$188,289,434,000",
-      "url": "https://www.nasdaq.com/market-activity/stocks/td/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1175,9 +1746,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$49,855,644",
+      "market_cap": "$51,274,300",
       "url": "https://www.nasdaq.com/market-activity/stocks/tpcs/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1190,9 +1761,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$7,342,172,200",
+      "market_cap": "$7,550,542,800",
       "url": "https://www.nasdaq.com/market-activity/stocks/ttan/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1205,9 +1776,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$27,563,175,900",
+      "market_cap": "$27,757,295,600",
       "url": "https://www.nasdaq.com/market-activity/stocks/ulta/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1220,9 +1791,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$43,020,800,000",
+      "market_cap": "$44,071,588,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/veev/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1235,9 +1806,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$7,901,425,700",
+      "market_cap": "$7,707,598,800",
       "url": "https://www.nasdaq.com/market-activity/stocks/vsxy/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1250,9 +1821,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$1,572,696,700",
+      "market_cap": "$1,616,426,110",
       "url": "https://www.nasdaq.com/market-activity/stocks/wlth/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-03",
@@ -1265,54 +1836,159 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "",
-      "market_cap": "$221,374,048",
+      "market_cap": "$214,321,968",
       "url": "https://www.nasdaq.com/market-activity/stocks/zumz/earnings",
-      "collected_at": "2026-12-03T16:00:29.146299+09:00"
+      "collected_at": "2026-12-04T06:30:29.609027+09:00"
     },
     {
       "event_date": "2026-12-02",
       "ticker": "AEO",
       "company": "American Eagle Outfitters, Inc.",
       "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "AMC",
+      "earnings_call_time": "TAS",
       "eps_estimate": "0.49",
       "eps_actual": "0.53",
+      "eps_surprise_pct": "8.16",
+      "result_status": "Beat",
+      "next_day_change_pct": "-2.67%",
+      "market_cap": "$3,520,715,780",
+      "url": "https://www.nasdaq.com/market-activity/stocks/aeo/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "AI",
+      "company": "C3.ai, Inc.",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-0.58",
+      "eps_actual": "-0.52",
+      "eps_surprise_pct": "10.34",
+      "result_status": "Beat",
+      "next_day_change_pct": "-34.46%",
+      "market_cap": "$1,763,755,010",
+      "url": "https://www.nasdaq.com/market-activity/stocks/ai/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "AOUT",
+      "company": "American Outdoor Brands, Inc.",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "0.33",
+      "eps_actual": "0.45",
+      "eps_surprise_pct": "36.36",
+      "result_status": "Beat",
+      "next_day_change_pct": "+13.45%",
+      "market_cap": "$228,949,024",
+      "url": "https://www.nasdaq.com/market-activity/stocks/aout/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "BLBD",
+      "company": "Blue Bird Corporation",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "1.33",
+      "eps_actual": "1.44",
+      "eps_surprise_pct": "8.27",
+      "result_status": "Beat",
+      "next_day_change_pct": "-24.22%",
+      "market_cap": "$1,810,919,810",
+      "url": "https://www.nasdaq.com/market-activity/stocks/blbd/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "BMO",
+      "company": "Bank Of Montreal",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "2.66",
+      "eps_actual": "2.67",
+      "eps_surprise_pct": "0.38",
+      "result_status": "Beat",
+      "next_day_change_pct": "-0.76%",
+      "market_cap": "$113,263,477,000",
+      "url": "https://www.nasdaq.com/market-activity/stocks/bmo/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "CBRL",
+      "company": "Cracker Barrel Old Country Store, Inc.",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "0",
+      "eps_actual": "0.60",
       "eps_surprise_pct": "-",
       "result_status": "Beat",
-      "next_day_change_pct": "",
-      "market_cap": "$3,696,667,650",
-      "url": "https://www.nasdaq.com/market-activity/stocks/aeo/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "next_day_change_pct": "-4.65%",
+      "market_cap": "$1,693,867,140",
+      "url": "https://www.nasdaq.com/market-activity/stocks/cbrl/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
       "ticker": "CRM",
       "company": "Salesforce, Inc.",
       "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "AMC",
+      "earnings_call_time": "TAS",
       "eps_estimate": "2.41",
-      "eps_actual": "2.66",
-      "eps_surprise_pct": "-",
+      "eps_actual": "3.08",
+      "eps_surprise_pct": "27.8",
       "result_status": "Beat",
-      "next_day_change_pct": "",
-      "market_cap": "$160,065,274,000",
+      "next_day_change_pct": "-4.93%",
+      "market_cap": "$158,320,509,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/crm/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "DCI",
+      "company": "Donaldson Company, Inc.",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "0.97",
+      "eps_actual": "1.07",
+      "eps_surprise_pct": "10.31",
+      "result_status": "Beat",
+      "next_day_change_pct": "+1.41%",
+      "market_cap": "$10,532,753,400",
+      "url": "https://www.nasdaq.com/market-activity/stocks/dci/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "FIVE",
+      "company": "Five Below, Inc.",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "1.18",
+      "eps_actual": "1.55",
+      "eps_surprise_pct": "31.36",
+      "result_status": "Beat",
+      "next_day_change_pct": "+3.24%",
+      "market_cap": "$11,410,499,600",
+      "url": "https://www.nasdaq.com/market-activity/stocks/five/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
       "ticker": "M",
       "company": "Macy's Inc",
       "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
+      "earnings_call_time": "TAS",
       "eps_estimate": "-0.16",
-      "eps_actual": "0.09",
-      "eps_surprise_pct": "-",
+      "eps_actual": "-0.06",
+      "eps_surprise_pct": "62.5",
       "result_status": "Beat",
-      "next_day_change_pct": "",
-      "market_cap": "$6,471,957,500",
+      "next_day_change_pct": "-2.53%",
+      "market_cap": "$5,476,874,200",
       "url": "https://www.nasdaq.com/market-activity/stocks/m/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1324,10 +2000,10 @@
       "eps_actual": "-0.19",
       "eps_surprise_pct": "-",
       "result_status": "Beat",
-      "next_day_change_pct": "",
-      "market_cap": "$416,334,208",
+      "next_day_change_pct": "-3.41%",
+      "market_cap": "$418,472,928",
       "url": "https://www.nasdaq.com/market-activity/stocks/mei/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1339,7 +2015,7 @@
       "eps_actual": "0.33",
       "eps_surprise_pct": "+1241.08",
       "result_status": "Beat",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-0.79%",
       "market_cap": "6.72B",
       "url": "https://finance.yahoo.com/quote/NIO",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -1349,15 +2025,30 @@
       "ticker": "NTSK",
       "company": "Netskope, Inc.",
       "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "AMC",
+      "earnings_call_time": "TAS",
       "eps_estimate": "-0.21",
-      "eps_actual": "-0.10",
-      "eps_surprise_pct": "-",
+      "eps_actual": "-0.16",
+      "eps_surprise_pct": "23.81",
       "result_status": "Beat",
-      "next_day_change_pct": "",
-      "market_cap": "$11,313,795,100",
+      "next_day_change_pct": "+30.76%",
+      "market_cap": "$11,571,205,100",
       "url": "https://www.nasdaq.com/market-activity/stocks/ntsk/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "SIG",
+      "company": "Signet Jewelers Limited",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "0.84",
+      "eps_actual": "1.32",
+      "eps_surprise_pct": "57.14",
+      "result_status": "Beat",
+      "next_day_change_pct": "-4.04%",
+      "market_cap": "$4,053,964,290",
+      "url": "https://www.nasdaq.com/market-activity/stocks/sig/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1369,10 +2060,25 @@
       "eps_actual": "8.86",
       "eps_surprise_pct": "+7.96",
       "result_status": "Beat",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-4.49%",
       "market_cap": "26.2B",
       "url": "https://finance.yahoo.com/quote/TCOM",
       "collected_at": "2026-12-03T06:30:25.815187+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "TLYS",
+      "company": "Tilly's, Inc.",
+      "event_name": "Earnings Oct/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "0.09",
+      "eps_actual": "0.10",
+      "eps_surprise_pct": "11.11",
+      "result_status": "Beat",
+      "next_day_change_pct": "-29.71%",
+      "market_cap": "$126,631,280",
+      "url": "https://www.nasdaq.com/market-activity/stocks/tlys/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1384,85 +2090,10 @@
       "eps_actual": "0.21",
       "eps_surprise_pct": "+24.61",
       "result_status": "Beat",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-1.29%",
       "market_cap": "2.09B",
       "url": "https://finance.yahoo.com/quote/VSTS",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "AI",
-      "company": "C3.ai, Inc.",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "AMC",
-      "eps_estimate": "-0.58",
-      "eps_actual": "-0.75",
-      "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$1,734,814,590",
-      "url": "https://www.nasdaq.com/market-activity/stocks/ai/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "AOUT",
-      "company": "American Outdoor Brands, Inc.",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "AMC",
-      "eps_estimate": "0.33",
-      "eps_actual": "0.24",
-      "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$225,225,760",
-      "url": "https://www.nasdaq.com/market-activity/stocks/aout/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "BLBD",
-      "company": "Blue Bird Corporation",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "AMC",
-      "eps_estimate": "1.33",
-      "eps_actual": "1.28",
-      "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$1,824,712,580",
-      "url": "https://www.nasdaq.com/market-activity/stocks/blbd/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "BMO",
-      "company": "Bank Of Montreal",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "2.66",
-      "eps_actual": "2.36",
-      "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$108,524,773,000",
-      "url": "https://www.nasdaq.com/market-activity/stocks/bmo/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "BNS",
-      "company": "Bank of Nova Scotia (The)",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "1.54",
-      "eps_actual": "1.39",
-      "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$103,306,600,000",
-      "url": "https://www.nasdaq.com/market-activity/stocks/bns/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1474,24 +2105,9 @@
       "eps_actual": "-7.60",
       "eps_surprise_pct": "-",
       "result_status": "Miss",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-4.88%",
       "market_cap": "$1,671,165",
       "url": "https://www.nasdaq.com/market-activity/stocks/brtx/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "CBRL",
-      "company": "Cracker Barrel Old Country Store, Inc.",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "0",
-      "eps_actual": "-0.74",
-      "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$1,714,431,360",
-      "url": "https://www.nasdaq.com/market-activity/stocks/cbrl/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
     },
     {
@@ -1504,7 +2120,7 @@
       "eps_actual": "0.37",
       "eps_surprise_pct": "-5.72",
       "result_status": "Miss",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-6.37%",
       "market_cap": "28B",
       "url": "https://finance.yahoo.com/quote/CPRT",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -1519,7 +2135,7 @@
       "eps_actual": "-0.52",
       "eps_surprise_pct": "-54.96",
       "result_status": "Miss",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-4.63%",
       "market_cap": "329.66M",
       "url": "https://finance.yahoo.com/quote/CTRN",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -1529,135 +2145,75 @@
       "ticker": "CXM",
       "company": "Sprinklr, Inc.",
       "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
+      "earnings_call_time": "TAS",
       "eps_estimate": "0.05",
       "eps_actual": "0.03",
-      "eps_surprise_pct": "-",
+      "eps_surprise_pct": "-40",
       "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$1,539,296,000",
+      "next_day_change_pct": "-2.04%",
+      "market_cap": "$1,476,609,660",
       "url": "https://www.nasdaq.com/market-activity/stocks/cxm/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "DCI",
-      "company": "Donaldson Company, Inc.",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "0.97",
-      "eps_actual": "0.94",
-      "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$9,911,475,200",
-      "url": "https://www.nasdaq.com/market-activity/stocks/dci/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
       "ticker": "DSGX",
       "company": "The Descartes Systems Group Inc.",
       "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "AMC",
+      "earnings_call_time": "TAS",
       "eps_estimate": "0.61",
-      "eps_actual": "0.50",
-      "eps_surprise_pct": "-",
+      "eps_actual": "0.58",
+      "eps_surprise_pct": "-4.92",
       "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$7,942,339,100",
+      "next_day_change_pct": "-7.30%",
+      "market_cap": "$8,139,982,300",
       "url": "https://www.nasdaq.com/market-activity/stocks/dsgx/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "FIVE",
-      "company": "Five Below, Inc.",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "AMC",
-      "eps_estimate": "1.18",
-      "eps_actual": "0.68",
-      "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$11,739,722,800",
-      "url": "https://www.nasdaq.com/market-activity/stocks/five/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
       "ticker": "PHR",
       "company": "Phreesia, Inc.",
       "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "AMC",
+      "earnings_call_time": "TAS",
       "eps_estimate": "0.13",
-      "eps_actual": "0.10",
-      "eps_surprise_pct": "-",
+      "eps_actual": "0.07",
+      "eps_surprise_pct": "-46.15",
       "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$768,438,270",
+      "next_day_change_pct": "-17.52%",
+      "market_cap": "$775,886,780",
       "url": "https://www.nasdaq.com/market-activity/stocks/phr/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "SIG",
-      "company": "Signet Jewelers Limited",
-      "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "0.84",
-      "eps_actual": "0.63",
-      "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$4,137,112,830",
-      "url": "https://www.nasdaq.com/market-activity/stocks/sig/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
       "ticker": "SNOW",
       "company": "Snowflake Inc.",
       "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "AMC",
-      "eps_estimate": "-0.32",
-      "eps_actual": "-0.84",
-      "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$105,741,214,000",
-      "url": "https://www.nasdaq.com/market-activity/stocks/snow/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "SY",
-      "company": "So-Young International Inc.",
-      "event_name": "-",
       "earnings_call_time": "TAS",
-      "eps_estimate": "-0.33",
-      "eps_actual": "-2",
-      "eps_surprise_pct": "-513.49",
+      "eps_estimate": "-0.32",
+      "eps_actual": "-0.70",
+      "eps_surprise_pct": "-118.75",
       "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "218.33M",
-      "url": "https://finance.yahoo.com/quote/SY",
-      "collected_at": "2026-12-03T06:30:25.815187+09:00"
+      "next_day_change_pct": "-5.07%",
+      "market_cap": "$105,399,001,000",
+      "url": "https://www.nasdaq.com/market-activity/stocks/snow/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
-      "ticker": "TLYS",
-      "company": "Tilly's, Inc.",
+      "ticker": "BNS",
+      "company": "Bank of Nova Scotia (The)",
       "event_name": "Earnings Oct/2026",
-      "earnings_call_time": "AMC",
-      "eps_estimate": "0.09",
-      "eps_actual": "-0.05",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "1.54",
+      "eps_actual": "1.54",
       "eps_surprise_pct": "-",
-      "result_status": "Miss",
-      "next_day_change_pct": "",
-      "market_cap": "$123,572,552",
-      "url": "https://www.nasdaq.com/market-activity/stocks/tlys/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "result_status": "Meet",
+      "next_day_change_pct": "-0.14%",
+      "market_cap": "$103,153,164,000",
+      "url": "https://www.nasdaq.com/market-activity/stocks/bns/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1669,7 +2225,7 @@
       "eps_actual": "0.02",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-0.68%",
       "market_cap": "$33,136,586",
       "url": "https://www.nasdaq.com/market-activity/stocks/aacg/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1684,7 +2240,7 @@
       "eps_actual": "0.19",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-6.58%",
       "market_cap": "$6,983,654",
       "url": "https://www.nasdaq.com/market-activity/stocks/alar/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1699,7 +2255,7 @@
       "eps_actual": "-0.18",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+1.18%",
       "market_cap": "$17,170,644",
       "url": "https://www.nasdaq.com/market-activity/stocks/brls/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1714,7 +2270,7 @@
       "eps_actual": "0.32",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+0.97%",
       "market_cap": "$126,264,384",
       "url": "https://www.nasdaq.com/market-activity/stocks/caas/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1729,7 +2285,7 @@
       "eps_actual": "-0.47",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-6.74%",
       "market_cap": "$10,816,885",
       "url": "https://www.nasdaq.com/market-activity/stocks/cety/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1744,7 +2300,7 @@
       "eps_actual": "-18.04",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-7.26%",
       "market_cap": "$1,893,463",
       "url": "https://www.nasdaq.com/market-activity/stocks/edva/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1759,7 +2315,7 @@
       "eps_actual": "-0.16",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-2.87%",
       "market_cap": "$190,371,856",
       "url": "https://www.nasdaq.com/market-activity/stocks/eh/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1774,7 +2330,7 @@
       "eps_actual": "-2.64",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+17.02%",
       "market_cap": "$2,124,793",
       "url": "https://www.nasdaq.com/market-activity/stocks/eocn/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1789,10 +2345,10 @@
       "eps_actual": "0.31",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
-      "market_cap": "$78,965,056",
+      "next_day_change_pct": "+0.51%",
+      "market_cap": "$78,095,568",
       "url": "https://www.nasdaq.com/market-activity/stocks/hnna/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1804,10 +2360,10 @@
       "eps_actual": "0.45",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
-      "market_cap": "$3,183,823,100",
+      "next_day_change_pct": "+4.47%",
+      "market_cap": "$3,214,566,910",
       "url": "https://www.nasdaq.com/market-activity/stocks/ken/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1819,10 +2375,25 @@
       "eps_actual": "0.15",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-3.01%",
       "market_cap": "$51,289,112",
       "url": "https://www.nasdaq.com/market-activity/stocks/litb/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "LYCA",
+      "company": "Lycia Therapeutics, Inc.",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-3.74",
+      "eps_surprise_pct": "-",
+      "result_status": "실제치 발표",
+      "next_day_change_pct": "+13.62%",
+      "market_cap": "$1,969,695,230",
+      "url": "https://www.nasdaq.com/market-activity/stocks/lyca/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1834,7 +2405,7 @@
       "eps_actual": "-2.70",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-7.34%",
       "market_cap": "$14,485,170",
       "url": "https://www.nasdaq.com/market-activity/stocks/ophi/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1849,7 +2420,7 @@
       "eps_actual": "-0.68",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-9.60%",
       "market_cap": "$7,587,431",
       "url": "https://www.nasdaq.com/market-activity/stocks/rebn/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1864,10 +2435,25 @@
       "eps_actual": "0.02",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+1.85%",
       "market_cap": "$46,284,416",
       "url": "https://www.nasdaq.com/market-activity/stocks/sj/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "SY",
+      "company": "So-Young International Inc.",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "-0.31",
+      "eps_surprise_pct": "-",
+      "result_status": "실제치 발표",
+      "next_day_change_pct": "-4.15%",
+      "market_cap": "$217,655,712",
+      "url": "https://www.nasdaq.com/market-activity/stocks/sy/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1889,15 +2475,30 @@
       "ticker": "VFS",
       "company": "VinFast Auto Ltd.",
       "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "BMO",
+      "earnings_call_time": "TAS",
       "eps_estimate": "-",
-      "eps_actual": "-0.41",
+      "eps_actual": "-0.46",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
-      "market_cap": "$6,503,909,900",
+      "next_day_change_pct": "+3.86%",
+      "market_cap": "$6,667,677,700",
       "url": "https://www.nasdaq.com/market-activity/stocks/vfs/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
+    },
+    {
+      "event_date": "2026-12-02",
+      "ticker": "WDH",
+      "company": "Waterdrop Inc.",
+      "event_name": "Earnings Sep/2026",
+      "earnings_call_time": "TAS",
+      "eps_estimate": "-",
+      "eps_actual": "0.06",
+      "eps_surprise_pct": "-",
+      "result_status": "실제치 발표",
+      "next_day_change_pct": "+3.00%",
+      "market_cap": "$359,301,952",
+      "url": "https://www.nasdaq.com/market-activity/stocks/wdh/earnings",
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1909,10 +2510,10 @@
       "eps_actual": "1.08",
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
-      "next_day_change_pct": "",
-      "market_cap": "$517,480,672",
+      "next_day_change_pct": "+0.44%",
+      "market_cap": "$522,549,472",
       "url": "https://www.nasdaq.com/market-activity/stocks/yb/earnings",
-      "collected_at": "2026-12-03T16:00:28.876572+09:00"
+      "collected_at": "2026-12-04T06:30:29.344143+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -1924,7 +2525,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-0.28%",
       "market_cap": "",
       "url": "https://www.nasdaq.com/market-activity/stocks/aexa/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -1939,7 +2540,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-1.24%",
       "market_cap": "4.49B",
       "url": "https://finance.yahoo.com/quote/AGX",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -1954,7 +2555,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-1.99%",
       "market_cap": "2.2B",
       "url": "https://finance.yahoo.com/quote/ASAN",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -1969,7 +2570,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-7.85%",
       "market_cap": "90.18M",
       "url": "https://finance.yahoo.com/quote/AVXL",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -1984,7 +2585,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+1.84%",
       "market_cap": "13.69B",
       "url": "https://finance.yahoo.com/quote/BF-A",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -1999,7 +2600,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+1.72%",
       "market_cap": "13.36B",
       "url": "https://finance.yahoo.com/quote/BF-B",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2014,7 +2615,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-3.09%",
       "market_cap": "6.27B",
       "url": "https://finance.yahoo.com/quote/BOX",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2029,7 +2630,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+3.42%",
       "market_cap": "95.6B",
       "url": "https://finance.yahoo.com/quote/CM",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2044,7 +2645,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-2.96%",
       "market_cap": "11.32B",
       "url": "https://finance.yahoo.com/quote/COO",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2059,7 +2660,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+0.47%",
       "market_cap": "22.02B",
       "url": "https://finance.yahoo.com/quote/CRDO",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2074,7 +2675,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+2.43%",
       "market_cap": "323.85M",
       "url": "https://finance.yahoo.com/quote/CRNC",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2089,7 +2690,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+0.53%",
       "market_cap": "29.41B",
       "url": "https://finance.yahoo.com/quote/DG",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2104,7 +2705,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-5.40%",
       "market_cap": "15.16B",
       "url": "https://finance.yahoo.com/quote/DOCU",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2119,7 +2720,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-8.35%",
       "market_cap": "4.41B",
       "url": "https://finance.yahoo.com/quote/DOO",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2134,7 +2735,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+0.83%",
       "market_cap": "1.79B",
       "url": "https://finance.yahoo.com/quote/DRVN",
       "collected_at": "2026-12-03T06:30:25.815187+09:00"
@@ -2149,7 +2750,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+0.00%",
       "market_cap": "160.47M",
       "url": "https://finance.yahoo.com/quote/ESOA",
       "collected_at": "2026-12-03T06:30:25.815187+09:00"
@@ -2164,7 +2765,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-2.72%",
       "market_cap": "307.03M",
       "url": "https://finance.yahoo.com/quote/FWDI",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2179,7 +2780,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+3.30%",
       "market_cap": "1B",
       "url": "https://finance.yahoo.com/quote/GSHD",
       "collected_at": "2026-12-03T06:30:25.815187+09:00"
@@ -2194,7 +2795,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+0.80%",
       "market_cap": "7.93B",
       "url": "https://finance.yahoo.com/quote/GTLB",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2209,7 +2810,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-1.24%",
       "market_cap": "12.64B",
       "url": "https://finance.yahoo.com/quote/GWRE",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2224,7 +2825,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+2.58%",
       "market_cap": "86.65M",
       "url": "https://finance.yahoo.com/quote/HERE",
       "collected_at": "2026-12-02T16:00:24.431354+09:00"
@@ -2239,7 +2840,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-1.36%",
       "market_cap": "7.8B",
       "url": "https://finance.yahoo.com/quote/HQY",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2254,7 +2855,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-11.60%",
       "market_cap": "12.15B",
       "url": "https://finance.yahoo.com/quote/HRL",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2269,7 +2870,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-0.98%",
       "market_cap": "1.85B",
       "url": "https://finance.yahoo.com/quote/IDT",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2284,7 +2885,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+1.38%",
       "market_cap": "24.16B",
       "url": "https://finance.yahoo.com/quote/IOT",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2299,7 +2900,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+1.21%",
       "market_cap": "39.53B",
       "url": "https://finance.yahoo.com/quote/KR",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2314,7 +2915,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+1.01%",
       "market_cap": "$152,923,424",
       "url": "https://www.nasdaq.com/market-activity/stocks/lee/earnings",
       "collected_at": "2026-12-02T16:00:28.901406+09:00"
@@ -2329,7 +2930,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+4.16%",
       "market_cap": "87.39M",
       "url": "https://finance.yahoo.com/quote/LUD",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2344,7 +2945,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-4.01%",
       "market_cap": "27.07B",
       "url": "https://finance.yahoo.com/quote/MDB",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2359,7 +2960,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+0.48%",
       "market_cap": "158.9M",
       "url": "https://finance.yahoo.com/quote/MENS",
       "collected_at": "2026-12-03T06:30:25.815187+09:00"
@@ -2374,7 +2975,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+4.89%",
       "market_cap": "138.27B",
       "url": "https://finance.yahoo.com/quote/MRVL",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2389,7 +2990,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-6.67%",
       "market_cap": "2.13B",
       "url": "https://finance.yahoo.com/quote/NCNO",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2404,7 +3005,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+4.56%",
       "market_cap": "35.3B",
       "url": "https://finance.yahoo.com/quote/NTAP",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2419,7 +3020,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-5.65%",
       "market_cap": "$802,374,590",
       "url": "https://www.nasdaq.com/market-activity/stocks/nwcl/earnings",
       "collected_at": "2026-12-03T16:00:28.876572+09:00"
@@ -2434,7 +3035,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+10.38%",
       "market_cap": "36.06B",
       "url": "https://finance.yahoo.com/quote/OKTA",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2449,7 +3050,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+0.48%",
       "market_cap": "498.46M",
       "url": "https://finance.yahoo.com/quote/OOMA",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2464,7 +3065,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-4.12%",
       "market_cap": "6.2B",
       "url": "https://finance.yahoo.com/quote/PATH",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2479,7 +3080,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+6.49%",
       "market_cap": "$12,908,527",
       "url": "https://www.nasdaq.com/market-activity/stocks/ptiv/earnings",
       "collected_at": "2026-12-02T16:00:28.901406+09:00"
@@ -2494,7 +3095,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+6.06%",
       "market_cap": "4.35B",
       "url": "https://finance.yahoo.com/quote/PVH",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2509,7 +3110,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-0.48%",
       "market_cap": "260.83B",
       "url": "https://finance.yahoo.com/quote/RY",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2524,7 +3125,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+3.71%",
       "market_cap": "8.92B",
       "url": "https://finance.yahoo.com/quote/S",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2539,7 +3140,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+12.78%",
       "market_cap": "6.29B",
       "url": "https://finance.yahoo.com/quote/SAIC",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2554,7 +3155,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-1.60%",
       "market_cap": "120.46M",
       "url": "https://finance.yahoo.com/quote/SIDU",
       "collected_at": "2026-12-02T16:00:24.431354+09:00"
@@ -2569,7 +3170,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-18.42%",
       "market_cap": "$126,090",
       "url": "https://www.nasdaq.com/market-activity/stocks/srtm/earnings",
       "collected_at": "2026-12-02T16:00:28.901406+09:00"
@@ -2584,7 +3185,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-4.13%",
       "market_cap": "191.57B",
       "url": "https://finance.yahoo.com/quote/TD",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2599,7 +3200,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-8.88%",
       "market_cap": "7.55B",
       "url": "https://finance.yahoo.com/quote/TTAN",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2614,7 +3215,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-1.96%",
       "market_cap": "27.76B",
       "url": "https://finance.yahoo.com/quote/ULTA",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2629,7 +3230,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-1.73%",
       "market_cap": "44.07B",
       "url": "https://finance.yahoo.com/quote/VEEV",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2644,25 +3245,10 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-28.32%",
       "market_cap": "7.71B",
       "url": "https://finance.yahoo.com/quote/VSXY",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
-    },
-    {
-      "event_date": "2026-12-02",
-      "ticker": "WDH",
-      "company": "Waterdrop Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "-",
-      "eps_actual": "-",
-      "eps_surprise_pct": "-",
-      "result_status": "예정",
-      "next_day_change_pct": "",
-      "market_cap": "$362,894,976",
-      "url": "https://www.nasdaq.com/market-activity/stocks/wdh/earnings",
-      "collected_at": "2026-12-02T16:00:28.901406+09:00"
     },
     {
       "event_date": "2026-12-02",
@@ -2674,7 +3260,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-7.63%",
       "market_cap": "1.62B",
       "url": "https://finance.yahoo.com/quote/WLTH",
       "collected_at": "2026-12-03T16:00:24.707610+09:00"
@@ -2689,7 +3275,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "-0.28%",
       "market_cap": "92.45M",
       "url": "https://finance.yahoo.com/quote/ZENA",
       "collected_at": "2026-12-02T06:30:25.925594+09:00"
@@ -2705,9 +3291,9 @@
       "eps_surprise_pct": "29.41",
       "result_status": "Beat",
       "next_day_change_pct": "-6.02%",
-      "market_cap": "$2,204,982,270",
+      "market_cap": "$2,094,663,550",
       "url": "https://www.nasdaq.com/market-activity/stocks/asan/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2765,9 +3351,9 @@
       "eps_surprise_pct": "14.58",
       "result_status": "Beat",
       "next_day_change_pct": "+5.35%",
-      "market_cap": "$7,797,571,100",
+      "market_cap": "$8,126,962,200",
       "url": "https://www.nasdaq.com/market-activity/stocks/hqy/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2780,9 +3366,9 @@
       "eps_surprise_pct": "537.5",
       "result_status": "Beat",
       "next_day_change_pct": "-19.38%",
-      "market_cap": "$27,066,931,200",
+      "market_cap": "$21,808,265,200",
       "url": "https://www.nasdaq.com/market-activity/stocks/mdb/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2795,9 +3381,9 @@
       "eps_surprise_pct": "7.59",
       "result_status": "Beat",
       "next_day_change_pct": "+0.16%",
-      "market_cap": "$134,753,223,000",
+      "market_cap": "$135,171,351,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/mrvl/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2810,9 +3396,9 @@
       "eps_surprise_pct": "66.67",
       "result_status": "Beat",
       "next_day_change_pct": "-5.97%",
-      "market_cap": "$6,715,187,700",
+      "market_cap": "$6,314,281,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/nio/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2825,9 +3411,9 @@
       "eps_surprise_pct": "9.81",
       "result_status": "Beat",
       "next_day_change_pct": "-6.78%",
-      "market_cap": "$35,304,354,000",
+      "market_cap": "$32,747,204,600",
       "url": "https://www.nasdaq.com/market-activity/stocks/ntap/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2840,9 +3426,9 @@
       "eps_surprise_pct": "62.79",
       "result_status": "Beat",
       "next_day_change_pct": "+1.97%",
-      "market_cap": "$36,062,061,000",
+      "market_cap": "$36,771,836,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/okta/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2855,9 +3441,9 @@
       "eps_surprise_pct": "9.52",
       "result_status": "Beat",
       "next_day_change_pct": "+2.99%",
-      "market_cap": "$498,456,000",
+      "market_cap": "$513,360,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/ooma/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2870,9 +3456,9 @@
       "eps_surprise_pct": "9.35",
       "result_status": "Beat",
       "next_day_change_pct": "+0.73%",
-      "market_cap": "$26,013,122,600",
+      "market_cap": "$26,202,034,200",
       "url": "https://www.nasdaq.com/market-activity/stocks/tcom/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2900,9 +3486,9 @@
       "eps_surprise_pct": "23.53",
       "result_status": "Beat",
       "next_day_change_pct": "+3.42%",
-      "market_cap": "$2,085,486,460",
+      "market_cap": "$2,158,323,710",
       "url": "https://www.nasdaq.com/market-activity/stocks/vsts/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2930,9 +3516,9 @@
       "eps_surprise_pct": "-7.5",
       "result_status": "Miss",
       "next_day_change_pct": "-1.89%",
-      "market_cap": "$28,004,407,300",
+      "market_cap": "$27,476,371,500",
       "url": "https://www.nasdaq.com/market-activity/stocks/cprt/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2945,9 +3531,9 @@
       "eps_surprise_pct": "-16.5",
       "result_status": "Miss",
       "next_day_change_pct": "-3.42%",
-      "market_cap": "$21,994,133,500",
+      "market_cap": "$21,242,325,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/crdo/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2960,9 +3546,9 @@
       "eps_surprise_pct": "-600",
       "result_status": "Miss",
       "next_day_change_pct": "+9.08%",
-      "market_cap": "$323,848,640",
+      "market_cap": "$363,169,184",
       "url": "https://www.nasdaq.com/market-activity/stocks/crnc/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -2990,9 +3576,9 @@
       "eps_surprise_pct": "-11.11",
       "result_status": "Miss",
       "next_day_change_pct": "+12.91%",
-      "market_cap": "$7,925,162,000",
+      "market_cap": "$8,948,085,800",
       "url": "https://www.nasdaq.com/market-activity/stocks/gtlb/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3005,9 +3591,9 @@
       "eps_surprise_pct": "-12.5",
       "result_status": "Miss",
       "next_day_change_pct": "+1.68%",
-      "market_cap": "$2,134,813,310",
+      "market_cap": "$2,163,595,520",
       "url": "https://www.nasdaq.com/market-activity/stocks/ncno/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3050,9 +3636,9 @@
       "eps_surprise_pct": "-",
       "result_status": "Meet",
       "next_day_change_pct": "+8.47%",
-      "market_cap": "$6,265,959,400",
+      "market_cap": "$6,796,926,500",
       "url": "https://www.nasdaq.com/market-activity/stocks/box/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3080,9 +3666,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-4.20%",
-      "market_cap": "$134,813,616",
+      "market_cap": "$129,157,096",
       "url": "https://www.nasdaq.com/market-activity/stocks/ambr/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3095,9 +3681,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-1.23%",
-      "market_cap": "$155,569,104",
+      "market_cap": "$153,660,224",
       "url": "https://www.nasdaq.com/market-activity/stocks/bnr/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3110,9 +3696,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-2.83%",
-      "market_cap": "$329,658,336",
+      "market_cap": "$320,318,144",
       "url": "https://www.nasdaq.com/market-activity/stocks/ctrn/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3125,9 +3711,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-6.63%",
-      "market_cap": "$86,648,840",
+      "market_cap": "$80,907,048",
       "url": "https://www.nasdaq.com/market-activity/stocks/here/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3140,9 +3726,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-1.57%",
-      "market_cap": "$23,744,084",
+      "market_cap": "$23,371,140",
       "url": "https://www.nasdaq.com/market-activity/stocks/pshg/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3155,9 +3741,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+0.68%",
-      "market_cap": "$230,584,768",
+      "market_cap": "$232,147,712",
       "url": "https://www.nasdaq.com/market-activity/stocks/rgco/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3170,9 +3756,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-7.32%",
-      "market_cap": "$103,596",
+      "market_cap": "$124,667",
       "url": "https://www.nasdaq.com/market-activity/stocks/srtm/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3185,9 +3771,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-2.11%",
-      "market_cap": "$492,162,336",
+      "market_cap": "$481,797,920",
       "url": "https://www.nasdaq.com/market-activity/stocks/vlgea/earnings",
-      "collected_at": "2026-12-03T16:00:28.608868+09:00"
+      "collected_at": "2026-12-04T06:30:29.067115+09:00"
     },
     {
       "event_date": "2026-12-01",
@@ -3589,7 +4175,7 @@
       "eps_actual": "-",
       "eps_surprise_pct": "-",
       "result_status": "예정",
-      "next_day_change_pct": "",
+      "next_day_change_pct": "+0.00%",
       "market_cap": "17.04M",
       "url": "https://finance.yahoo.com/quote/LMEFF",
       "collected_at": "2026-12-01T06:30:26.322963+09:00"
@@ -3905,9 +4491,9 @@
       "eps_surprise_pct": "108.57",
       "result_status": "Beat",
       "next_day_change_pct": "+4.14%",
-      "market_cap": "$61,943,168",
+      "market_cap": "$68,916,904",
       "url": "https://www.nasdaq.com/market-activity/stocks/cang/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -3920,9 +4506,9 @@
       "eps_surprise_pct": "15.15",
       "result_status": "Beat",
       "next_day_change_pct": "+7.31%",
-      "market_cap": "$2,241,469,180",
+      "market_cap": "$2,439,863,040",
       "url": "https://www.nasdaq.com/market-activity/stocks/cha/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -3935,9 +4521,9 @@
       "eps_surprise_pct": "200",
       "result_status": "Beat",
       "next_day_change_pct": "-5.84%",
-      "market_cap": "$85,538,400",
+      "market_cap": "$95,567,032",
       "url": "https://www.nasdaq.com/market-activity/stocks/hmr/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -3950,9 +4536,9 @@
       "eps_surprise_pct": "20",
       "result_status": "Beat",
       "next_day_change_pct": "+3.99%",
-      "market_cap": "$1,435,669,500",
+      "market_cap": "$1,450,492,030",
       "url": "https://www.nasdaq.com/market-activity/stocks/nat/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -3965,9 +4551,9 @@
       "eps_surprise_pct": "9.68",
       "result_status": "Beat",
       "next_day_change_pct": "+3.74%",
-      "market_cap": "$569,501,760",
+      "market_cap": "$538,192,640",
       "url": "https://www.nasdaq.com/market-activity/stocks/nne/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -3980,9 +4566,9 @@
       "eps_surprise_pct": "44.74",
       "result_status": "Beat",
       "next_day_change_pct": "-13.60%",
-      "market_cap": "$20,906,651,600",
+      "market_cap": "$21,147,125,800",
       "url": "https://www.nasdaq.com/market-activity/stocks/rbrk/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -4010,9 +4596,9 @@
       "eps_surprise_pct": "-",
       "result_status": "Meet",
       "next_day_change_pct": "-8.72%",
-      "market_cap": "$239,249,056",
+      "market_cap": "$256,102,336",
       "url": "https://www.nasdaq.com/market-activity/stocks/trx/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -4025,9 +4611,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+0.35%",
-      "market_cap": "$30,180,688",
+      "market_cap": "$30,145,388",
       "url": "https://www.nasdaq.com/market-activity/stocks/bosc/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -4055,9 +4641,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+11.86%",
-      "market_cap": "$12,754,307",
+      "market_cap": "$13,237,425",
       "url": "https://www.nasdaq.com/market-activity/stocks/ctrm/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -4145,9 +4731,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+7.65%",
-      "market_cap": "$55,639,880",
+      "market_cap": "$57,849,032",
       "url": "https://www.nasdaq.com/market-activity/stocks/pxs/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -4160,9 +4746,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-3.63%",
-      "market_cap": "$2,031,120",
+      "market_cap": "$1,911,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/rbne/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -4580,9 +5166,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "-11.46%",
-      "market_cap": "$17,886,038",
+      "market_cap": "$17,628,684",
       "url": "https://www.nasdaq.com/market-activity/stocks/mob/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -4687,7 +5273,7 @@
       "next_day_change_pct": "+2.04%",
       "market_cap": "",
       "url": "https://www.nasdaq.com/market-activity/stocks/pwrl/earnings",
-      "collected_at": "2026-12-03T16:00:28.336517+09:00"
+      "collected_at": "2026-12-04T06:30:28.779394+09:00"
     },
     {
       "event_date": "2026-11-30",
@@ -5315,9 +5901,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-1.55%",
-      "market_cap": "$7,883,808,800",
+      "market_cap": "$7,912,739,800",
       "url": "https://www.nasdaq.com/market-activity/stocks/kt/earnings",
-      "collected_at": "2026-12-03T16:00:27.601504+09:00"
+      "collected_at": "2026-12-04T06:30:28.065626+09:00"
     },
     {
       "event_date": "2026-11-27",
@@ -5330,9 +5916,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+1.02%",
-      "market_cap": "$16,329,631",
+      "market_cap": "$15,666,499",
       "url": "https://www.nasdaq.com/market-activity/stocks/leds/earnings",
-      "collected_at": "2026-12-03T16:00:27.601504+09:00"
+      "collected_at": "2026-12-04T06:30:28.065626+09:00"
     },
     {
       "event_date": "2026-11-27",
@@ -5405,9 +5991,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-3.26%",
-      "market_cap": "$279,940,320",
+      "market_cap": "$277,748,992",
       "url": "https://www.nasdaq.com/market-activity/stocks/xyf/earnings",
-      "collected_at": "2026-12-03T16:00:27.601504+09:00"
+      "collected_at": "2026-12-04T06:30:28.065626+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5480,9 +6066,9 @@
       "eps_surprise_pct": "1450",
       "result_status": "Beat",
       "next_day_change_pct": "+6.28%",
-      "market_cap": "$6,647,942,700",
+      "market_cap": "$6,652,660,700",
       "url": "https://www.nasdaq.com/market-activity/stocks/bz/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5557,7 +6143,7 @@
       "next_day_change_pct": "-7.24%",
       "market_cap": "$617,784,060",
       "url": "https://www.nasdaq.com/market-activity/stocks/hdl/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5585,9 +6171,9 @@
       "eps_surprise_pct": "37.5",
       "result_status": "Beat",
       "next_day_change_pct": "+4.55%",
-      "market_cap": "$11,844,567,000",
+      "market_cap": "$11,502,520,300",
       "url": "https://www.nasdaq.com/market-activity/stocks/li/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5645,9 +6231,9 @@
       "eps_surprise_pct": "-25.69",
       "result_status": "Miss",
       "next_day_change_pct": "+4.03%",
-      "market_cap": "$3,264,941,820",
+      "market_cap": "$3,182,600,700",
       "url": "https://www.nasdaq.com/market-activity/stocks/bma/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5675,9 +6261,9 @@
       "eps_surprise_pct": "-4.42",
       "result_status": "Miss",
       "next_day_change_pct": "+2.06%",
-      "market_cap": "$176,103,145,000",
+      "market_cap": "$174,045,905,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/de/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5690,9 +6276,9 @@
       "eps_surprise_pct": "-100",
       "result_status": "Miss",
       "next_day_change_pct": "-2.25%",
-      "market_cap": "$2,729,143,040",
+      "market_cap": "$2,634,965,500",
       "url": "https://www.nasdaq.com/market-activity/stocks/gds/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5735,9 +6321,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+9.56%",
-      "market_cap": "$6,639,367",
+      "market_cap": "$6,324,041",
       "url": "https://www.nasdaq.com/market-activity/stocks/adxn/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5780,9 +6366,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+1.29%",
-      "market_cap": "$324,525,856",
+      "market_cap": "$327,276,096",
       "url": "https://www.nasdaq.com/market-activity/stocks/dsx/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5825,9 +6411,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+2.88%",
-      "market_cap": "$661,063,230",
+      "market_cap": "$602,039,680",
       "url": "https://www.nasdaq.com/market-activity/stocks/finv/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5840,9 +6426,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+4.21%",
-      "market_cap": "$1,962,193,150",
+      "market_cap": "$1,979,549,570",
       "url": "https://www.nasdaq.com/market-activity/stocks/forty/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5855,9 +6441,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+2.56%",
-      "market_cap": "$264,018,368",
+      "market_cap": "$263,646,512",
       "url": "https://www.nasdaq.com/market-activity/stocks/gass/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5870,9 +6456,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+6.88%",
-      "market_cap": "$496,809,824",
+      "market_cap": "$482,815,168",
       "url": "https://www.nasdaq.com/market-activity/stocks/gotu/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5885,9 +6471,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-1.18%",
-      "market_cap": "$1,318,399,620",
+      "market_cap": "$1,310,611,970",
       "url": "https://www.nasdaq.com/market-activity/stocks/imkta/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5930,9 +6516,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+0.00%",
-      "market_cap": "$479,624,000",
+      "market_cap": "$474,598,016",
       "url": "https://www.nasdaq.com/market-activity/stocks/magn/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5945,9 +6531,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+6.32%",
-      "market_cap": "$22,647,550",
+      "market_cap": "$21,199,724",
       "url": "https://www.nasdaq.com/market-activity/stocks/nnox/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -5990,9 +6576,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+13.61%",
-      "market_cap": "$243,111,392",
+      "market_cap": "$251,559,280",
       "url": "https://www.nasdaq.com/market-activity/stocks/ysg/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -6335,9 +6921,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "+3.00%",
-      "market_cap": "$185,076,352",
+      "market_cap": "$185,925,328",
       "url": "https://www.nasdaq.com/market-activity/stocks/omse/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -6365,9 +6951,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "+0.83%",
-      "market_cap": "$366,344,704",
+      "market_cap": "$338,417,056",
       "url": "https://www.nasdaq.com/market-activity/stocks/psny/earnings",
-      "collected_at": "2026-12-03T16:00:27.106791+09:00"
+      "collected_at": "2026-12-04T06:30:27.515977+09:00"
     },
     {
       "event_date": "2026-11-25",
@@ -6485,9 +7071,9 @@
       "eps_surprise_pct": "4.37",
       "result_status": "Beat",
       "next_day_change_pct": "+6.44%",
-      "market_cap": "$178,199,298,000",
+      "market_cap": "$169,791,078,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/adi/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6500,9 +7086,9 @@
       "eps_surprise_pct": "25.99",
       "result_status": "Beat",
       "next_day_change_pct": "-3.48%",
-      "market_cap": "$51,513,278,000",
+      "market_cap": "$51,348,959,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/adsk/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6515,9 +7101,9 @@
       "eps_surprise_pct": "21.27",
       "result_status": "Beat",
       "next_day_change_pct": "+5.27%",
-      "market_cap": "$8,120,666,600",
+      "market_cap": "$7,939,896,300",
       "url": "https://www.nasdaq.com/market-activity/stocks/anf/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6530,9 +7116,9 @@
       "eps_surprise_pct": "9.46",
       "result_status": "Beat",
       "next_day_change_pct": "+2.97%",
-      "market_cap": "$21,725,691,900",
+      "market_cap": "$21,773,930,500",
       "url": "https://www.nasdaq.com/market-activity/stocks/bby/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6545,9 +7131,9 @@
       "eps_surprise_pct": "3.59",
       "result_status": "Beat",
       "next_day_change_pct": "+2.34%",
-      "market_cap": "$14,929,848,300",
+      "market_cap": "$14,368,947,200",
       "url": "https://www.nasdaq.com/market-activity/stocks/burl/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6560,9 +7146,9 @@
       "eps_surprise_pct": "111.11",
       "result_status": "Beat",
       "next_day_change_pct": "+1.27%",
-      "market_cap": "$1,404,147,580",
+      "market_cap": "$1,513,561,600",
       "url": "https://www.nasdaq.com/market-activity/stocks/clsk/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6605,9 +7191,9 @@
       "eps_surprise_pct": "39.85",
       "result_status": "Beat",
       "next_day_change_pct": "+0.60%",
-      "market_cap": "$224,448,266,000",
+      "market_cap": "$227,080,520,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/dell/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6620,9 +7206,9 @@
       "eps_surprise_pct": "40.58",
       "result_status": "Beat",
       "next_day_change_pct": "+3.54%",
-      "market_cap": "$13,342,540,800",
+      "market_cap": "$13,150,458,900",
       "url": "https://www.nasdaq.com/market-activity/stocks/dks/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6635,9 +7221,9 @@
       "eps_surprise_pct": "30.34",
       "result_status": "Beat",
       "next_day_change_pct": "-1.58%",
-      "market_cap": "$26,510,264,300",
+      "market_cap": "$27,458,453,500",
       "url": "https://www.nasdaq.com/market-activity/stocks/dltr/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6665,9 +7251,9 @@
       "eps_surprise_pct": "20.79",
       "result_status": "Beat",
       "next_day_change_pct": "-0.77%",
-      "market_cap": "$5,630,563,300",
+      "market_cap": "$5,848,855,600",
       "url": "https://www.nasdaq.com/market-activity/stocks/dy/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6680,9 +7266,9 @@
       "eps_surprise_pct": "132.26",
       "result_status": "Beat",
       "next_day_change_pct": "-1.98%",
-      "market_cap": "$459,226,048",
+      "market_cap": "$454,976,576",
       "url": "https://www.nasdaq.com/market-activity/stocks/embc/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6695,9 +7281,9 @@
       "eps_surprise_pct": "75",
       "result_status": "Beat",
       "next_day_change_pct": "-20.67%",
-      "market_cap": "$788,542,460",
+      "market_cap": "$816,089,790",
       "url": "https://www.nasdaq.com/market-activity/stocks/gdrx/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6710,9 +7296,9 @@
       "eps_surprise_pct": "12.16",
       "result_status": "Beat",
       "next_day_change_pct": "+11.49%",
-      "market_cap": "$27,540,697,100",
+      "market_cap": "$28,658,917,400",
       "url": "https://www.nasdaq.com/market-activity/stocks/hpq/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6725,9 +7311,9 @@
       "eps_surprise_pct": "25",
       "result_status": "Beat",
       "next_day_change_pct": "+0.32%",
-      "market_cap": "$2,080,619,140",
+      "market_cap": "$2,122,530,940",
       "url": "https://www.nasdaq.com/market-activity/stocks/kc/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6740,9 +7326,9 @@
       "eps_surprise_pct": "3300",
       "result_status": "Beat",
       "next_day_change_pct": "+5.41%",
-      "market_cap": "$3,064,565,250",
+      "market_cap": "$3,018,081,020",
       "url": "https://www.nasdaq.com/market-activity/stocks/kss/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6755,9 +7341,9 @@
       "eps_surprise_pct": "1.82",
       "result_status": "Beat",
       "next_day_change_pct": "-1.25%",
-      "market_cap": "$621,682,940",
+      "market_cap": "$619,451,460",
       "url": "https://www.nasdaq.com/market-activity/stocks/mov/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6770,9 +7356,9 @@
       "eps_surprise_pct": "86.21",
       "result_status": "Beat",
       "next_day_change_pct": "-15.19%",
-      "market_cap": "$12,814,486,500",
+      "market_cap": "$12,787,227,600",
       "url": "https://www.nasdaq.com/market-activity/stocks/ntnx/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6785,9 +7371,9 @@
       "eps_surprise_pct": "24.51",
       "result_status": "Beat",
       "next_day_change_pct": "-0.60%",
-      "market_cap": "$13,803,141,100",
+      "market_cap": "$14,106,883,100",
       "url": "https://www.nasdaq.com/market-activity/stocks/sjm/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6800,9 +7386,9 @@
       "eps_surprise_pct": "162.5",
       "result_status": "Beat",
       "next_day_change_pct": "+2.06%",
-      "market_cap": "$519,841,696",
+      "market_cap": "$519,371,040",
       "url": "https://www.nasdaq.com/market-activity/stocks/titn/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6815,9 +7401,9 @@
       "eps_surprise_pct": "0.65",
       "result_status": "Beat",
       "next_day_change_pct": "-10.33%",
-      "market_cap": "$6,172,672,500",
+      "market_cap": "$6,148,687,900",
       "url": "https://www.nasdaq.com/market-activity/stocks/urbn/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6830,9 +7416,9 @@
       "eps_surprise_pct": "6.45",
       "result_status": "Beat",
       "next_day_change_pct": "-0.15%",
-      "market_cap": "$6,104,238,600",
+      "market_cap": "$6,089,830,400",
       "url": "https://www.nasdaq.com/market-activity/stocks/vips/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6860,9 +7446,9 @@
       "eps_surprise_pct": "-52.94",
       "result_status": "Miss",
       "next_day_change_pct": "-19.77%",
-      "market_cap": "$1,687,950,720",
+      "market_cap": "$1,667,204,480",
       "url": "https://www.nasdaq.com/market-activity/stocks/amba/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6875,9 +7461,9 @@
       "eps_surprise_pct": "-56.1",
       "result_status": "Miss",
       "next_day_change_pct": "-1.97%",
-      "market_cap": "$1,813,621,890",
+      "market_cap": "$1,762,562,690",
       "url": "https://www.nasdaq.com/market-activity/stocks/bbar/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6920,9 +7506,9 @@
       "eps_surprise_pct": "-9.52",
       "result_status": "Miss",
       "next_day_change_pct": "+3.90%",
-      "market_cap": "$4,377,041,400",
+      "market_cap": "$4,279,059,970",
       "url": "https://www.nasdaq.com/market-activity/stocks/ggal/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6935,9 +7521,9 @@
       "eps_surprise_pct": "-20",
       "result_status": "Miss",
       "next_day_change_pct": "-1.21%",
-      "market_cap": "$5,213,414,400",
+      "market_cap": "$5,401,918,500",
       "url": "https://www.nasdaq.com/market-activity/stocks/mmed/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6950,9 +7536,9 @@
       "eps_surprise_pct": "-76.19",
       "result_status": "Miss",
       "next_day_change_pct": "-3.63%",
-      "market_cap": "$296,847,264",
+      "market_cap": "$287,061,088",
       "url": "https://www.nasdaq.com/market-activity/stocks/shoe/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6965,9 +7551,9 @@
       "eps_surprise_pct": "-21.74",
       "result_status": "Miss",
       "next_day_change_pct": "+3.50%",
-      "market_cap": "$510,484,640",
+      "market_cap": "$513,331,200",
       "url": "https://www.nasdaq.com/market-activity/stocks/valn/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -6995,9 +7581,9 @@
       "eps_surprise_pct": "-16.41",
       "result_status": "Miss",
       "next_day_change_pct": "+0.68%",
-      "market_cap": "$41,221,599,000",
+      "market_cap": "$41,923,699,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/wday/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7040,9 +7626,9 @@
       "eps_surprise_pct": "-",
       "result_status": "Meet",
       "next_day_change_pct": "+2.97%",
-      "market_cap": "$4,893,244,900",
+      "market_cap": "$5,032,813,600",
       "url": "https://www.nasdaq.com/market-activity/stocks/bili/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7055,9 +7641,9 @@
       "eps_surprise_pct": "-",
       "result_status": "Meet",
       "next_day_change_pct": "-2.91%",
-      "market_cap": "$948,326,980",
+      "market_cap": "$976,973,700",
       "url": "https://www.nasdaq.com/market-activity/stocks/itrn/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7070,9 +7656,9 @@
       "eps_surprise_pct": "-",
       "result_status": "Meet",
       "next_day_change_pct": "-0.07%",
-      "market_cap": "$119,100,531,000",
+      "market_cap": "$120,955,281,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/mdt/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7085,9 +7671,9 @@
       "eps_surprise_pct": "-",
       "result_status": "Meet",
       "next_day_change_pct": "-7.59%",
-      "market_cap": "$580,756,480",
+      "market_cap": "$584,409,020",
       "url": "https://www.nasdaq.com/market-activity/stocks/qfin/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7115,9 +7701,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+0.76%",
-      "market_cap": "$3,743,127,040",
+      "market_cap": "$3,752,684,030",
       "url": "https://www.nasdaq.com/market-activity/stocks/bwlp/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7130,9 +7716,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+6.97%",
-      "market_cap": "$170,897,472",
+      "market_cap": "$168,572,320",
       "url": "https://www.nasdaq.com/market-activity/stocks/bzun/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7145,9 +7731,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+1.03%",
-      "market_cap": "$5,365,238,800",
+      "market_cap": "$5,373,944,300",
       "url": "https://www.nasdaq.com/market-activity/stocks/cmbt/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7160,9 +7746,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-4.71%",
-      "market_cap": "$264,638,016",
+      "market_cap": "$260,640,880",
       "url": "https://www.nasdaq.com/market-activity/stocks/ello/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7175,9 +7761,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+6.76%",
-      "market_cap": "$108,597,920",
+      "market_cap": "$111,157,464",
       "url": "https://www.nasdaq.com/market-activity/stocks/flx/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7205,9 +7791,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-11.24%",
-      "market_cap": "$347,327,584",
+      "market_cap": "$346,657,056",
       "url": "https://www.nasdaq.com/market-activity/stocks/noah/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7220,9 +7806,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+2.47%",
-      "market_cap": "$116,602,864",
+      "market_cap": "$114,246,584",
       "url": "https://www.nasdaq.com/market-activity/stocks/plg/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7250,9 +7836,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+8.71%",
-      "market_cap": "$784,495,870",
+      "market_cap": "$789,856,900",
       "url": "https://www.nasdaq.com/market-activity/stocks/tigr/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7280,9 +7866,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+3.72%",
-      "market_cap": "$254,459,072",
+      "market_cap": "$250,997,040",
       "url": "https://www.nasdaq.com/market-activity/stocks/zh/earnings",
-      "collected_at": "2026-12-03T16:00:26.855502+09:00"
+      "collected_at": "2026-12-04T06:30:27.261115+09:00"
     },
     {
       "event_date": "2026-11-24",
@@ -7940,9 +8526,9 @@
       "eps_surprise_pct": "8.14",
       "result_status": "Beat",
       "next_day_change_pct": "+4.25%",
-      "market_cap": "$50,693,628,000",
+      "market_cap": "$51,852,354,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/a/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -7955,9 +8541,9 @@
       "eps_surprise_pct": "71.24",
       "result_status": "Beat",
       "next_day_change_pct": "+8.16%",
-      "market_cap": "$286,543,264",
+      "market_cap": "$284,094,176",
       "url": "https://www.nasdaq.com/market-activity/stocks/alco/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -7970,9 +8556,9 @@
       "eps_surprise_pct": "6.35",
       "result_status": "Beat",
       "next_day_change_pct": "+20.10%",
-      "market_cap": "$5,870,920,200",
+      "market_cap": "$5,968,850,400",
       "url": "https://www.nasdaq.com/market-activity/stocks/amtm/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8000,9 +8586,9 @@
       "eps_surprise_pct": "43.59",
       "result_status": "Beat",
       "next_day_change_pct": "-12.44%",
-      "market_cap": "$4,680,021",
+      "market_cap": "$4,828,870",
       "url": "https://www.nasdaq.com/market-activity/stocks/blrx/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8015,9 +8601,9 @@
       "eps_surprise_pct": "33.33",
       "result_status": "Beat",
       "next_day_change_pct": "-7.16%",
-      "market_cap": "$2,254,731,010",
+      "market_cap": "$2,245,323,260",
       "url": "https://www.nasdaq.com/market-activity/stocks/cent/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8030,9 +8616,9 @@
       "eps_surprise_pct": "33.33",
       "result_status": "Beat",
       "next_day_change_pct": "-7.86%",
-      "market_cap": "$2,254,731,010",
+      "market_cap": "$2,245,323,260",
       "url": "https://www.nasdaq.com/market-activity/stocks/centa/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8045,9 +8631,9 @@
       "eps_surprise_pct": "70.73",
       "result_status": "Beat",
       "next_day_change_pct": "-3.07%",
-      "market_cap": "$15,476,597",
+      "market_cap": "$14,879,255",
       "url": "https://www.nasdaq.com/market-activity/stocks/cosm/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8060,9 +8646,9 @@
       "eps_surprise_pct": "-",
       "result_status": "Beat",
       "next_day_change_pct": "+0.90%",
-      "market_cap": "$240,098,066,000",
+      "market_cap": "$246,570,222,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/crwd/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8075,9 +8661,9 @@
       "eps_surprise_pct": "3.5",
       "result_status": "Beat",
       "next_day_change_pct": "+13.35%",
-      "market_cap": "$1,417,564,290",
+      "market_cap": "$1,400,401,280",
       "url": "https://www.nasdaq.com/market-activity/stocks/cty/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8090,9 +8676,9 @@
       "eps_surprise_pct": "71.92",
       "result_status": "Beat",
       "next_day_change_pct": "-7.75%",
-      "market_cap": "$8,652,661",
+      "market_cap": "$7,295,381",
       "url": "https://www.nasdaq.com/market-activity/stocks/dfns/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8105,9 +8691,9 @@
       "eps_surprise_pct": "50",
       "result_status": "Beat",
       "next_day_change_pct": "+0.00%",
-      "market_cap": "$74,092,088",
+      "market_cap": "$74,219,832",
       "url": "https://www.nasdaq.com/market-activity/stocks/fsi/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8120,9 +8706,9 @@
       "eps_surprise_pct": "16.1",
       "result_status": "Beat",
       "next_day_change_pct": "-16.31%",
-      "market_cap": "$61,952,782,000",
+      "market_cap": "$61,235,950,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/hpe/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8135,9 +8721,9 @@
       "eps_surprise_pct": "4.27",
       "result_status": "Beat",
       "next_day_change_pct": "-3.52%",
-      "market_cap": "$17,440,184,300",
+      "market_cap": "$17,644,611,600",
       "url": "https://www.nasdaq.com/market-activity/stocks/j/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8150,9 +8736,9 @@
       "eps_surprise_pct": "42.86",
       "result_status": "Beat",
       "next_day_change_pct": "-8.78%",
-      "market_cap": "$6,630,700",
+      "market_cap": "$6,611,773",
       "url": "https://www.nasdaq.com/market-activity/stocks/surg/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8165,9 +8751,9 @@
       "eps_surprise_pct": "12.5",
       "result_status": "Beat",
       "next_day_change_pct": "+6.92%",
-      "market_cap": "$27,576,762,400",
+      "market_cap": "$28,295,116,800",
       "url": "https://www.nasdaq.com/market-activity/stocks/sym/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8195,9 +8781,9 @@
       "eps_surprise_pct": "13",
       "result_status": "Beat",
       "next_day_change_pct": "+2.75%",
-      "market_cap": "$26,213,449,700",
+      "market_cap": "$26,033,905,700",
       "url": "https://www.nasdaq.com/market-activity/stocks/zm/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8210,9 +8796,9 @@
       "eps_surprise_pct": "-1700",
       "result_status": "Miss",
       "next_day_change_pct": "+14.51%",
-      "market_cap": "$927,906,940",
+      "market_cap": "$909,357,250",
       "url": "https://www.nasdaq.com/market-activity/stocks/cmp/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8225,9 +8811,9 @@
       "eps_surprise_pct": "-38.89",
       "result_status": "Miss",
       "next_day_change_pct": "+7.89%",
-      "market_cap": "$1,078,814,340",
+      "market_cap": "$1,082,508,930",
       "url": "https://www.nasdaq.com/market-activity/stocks/flnc/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8255,9 +8841,9 @@
       "eps_surprise_pct": "-66.67",
       "result_status": "Miss",
       "next_day_change_pct": "+13.21%",
-      "market_cap": "$2,925,717",
+      "market_cap": "$3,006,302",
       "url": "https://www.nasdaq.com/market-activity/stocks/icon/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8270,9 +8856,9 @@
       "eps_surprise_pct": "-7.41",
       "result_status": "Miss",
       "next_day_change_pct": "+0.48%",
-      "market_cap": "$651,861,570",
+      "market_cap": "$648,885,060",
       "url": "https://www.nasdaq.com/market-activity/stocks/pflt/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8285,9 +8871,9 @@
       "eps_surprise_pct": "-7.14",
       "result_status": "Miss",
       "next_day_change_pct": "-5.94%",
-      "market_cap": "$201,764,928",
+      "market_cap": "$194,582,368",
       "url": "https://www.nasdaq.com/market-activity/stocks/pnnt/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8300,9 +8886,9 @@
       "eps_surprise_pct": "-2.17",
       "result_status": "Miss",
       "next_day_change_pct": "-16.97%",
-      "market_cap": "$10,089,733,100",
+      "market_cap": "$10,036,284,400",
       "url": "https://www.nasdaq.com/market-activity/stocks/smtc/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8315,9 +8901,9 @@
       "eps_surprise_pct": "-101.89",
       "result_status": "Miss",
       "next_day_change_pct": "-22.44%",
-      "market_cap": "$606,684,610",
+      "market_cap": "$623,774,340",
       "url": "https://www.nasdaq.com/market-activity/stocks/vnet/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8330,9 +8916,9 @@
       "eps_surprise_pct": "-81.82",
       "result_status": "Miss",
       "next_day_change_pct": "-3.75%",
-      "market_cap": "$754,800,000",
+      "market_cap": "$760,750,020",
       "url": "https://www.nasdaq.com/market-activity/stocks/vrex/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8345,9 +8931,9 @@
       "eps_surprise_pct": "-125",
       "result_status": "Miss",
       "next_day_change_pct": "+1.04%",
-      "market_cap": "$42,326,811,000",
+      "market_cap": "$43,483,910,000",
       "url": "https://www.nasdaq.com/market-activity/stocks/zs/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8360,9 +8946,9 @@
       "eps_surprise_pct": "-",
       "result_status": "Meet",
       "next_day_change_pct": "+1.37%",
-      "market_cap": "$987,390,660",
+      "market_cap": "$926,062,020",
       "url": "https://www.nasdaq.com/market-activity/stocks/tuya/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8375,9 +8961,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-6.67%",
-      "market_cap": "$46,855,720",
+      "market_cap": "$44,420,392",
       "url": "https://www.nasdaq.com/market-activity/stocks/adbt/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8390,9 +8976,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-4.89%",
-      "market_cap": "$12,837,826",
+      "market_cap": "$12,979,420",
       "url": "https://www.nasdaq.com/market-activity/stocks/asbp/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8405,9 +8991,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-2.84%",
-      "market_cap": "$5,924,341",
+      "market_cap": "$5,730,817",
       "url": "https://www.nasdaq.com/market-activity/stocks/atxg/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8420,9 +9006,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-9.15%",
-      "market_cap": "$126,229,008",
+      "market_cap": "$123,932,544",
       "url": "https://www.nasdaq.com/market-activity/stocks/bnai/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8435,9 +9021,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-10.74%",
-      "market_cap": "$1,718,165",
+      "market_cap": "$1,546,812",
       "url": "https://www.nasdaq.com/market-activity/stocks/buru/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8465,9 +9051,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-2.36%",
-      "market_cap": "$6,765,304",
+      "market_cap": "$6,427,376",
       "url": "https://www.nasdaq.com/market-activity/stocks/cenn/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8480,9 +9066,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-13.82%",
-      "market_cap": "$40,916,048",
+      "market_cap": "$60,098,020",
       "url": "https://www.nasdaq.com/market-activity/stocks/circ/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8495,9 +9081,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-8.11%",
-      "market_cap": "$35,566,192",
+      "market_cap": "$33,894,632",
       "url": "https://www.nasdaq.com/market-activity/stocks/crgo/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8525,9 +9111,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-2.91%",
-      "market_cap": "$2,601,458,690",
+      "market_cap": "$2,649,515,780",
       "url": "https://www.nasdaq.com/market-activity/stocks/dac/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8540,9 +9126,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-5.67%",
-      "market_cap": "$1,679,430",
+      "market_cap": "$2,010,101",
       "url": "https://www.nasdaq.com/market-activity/stocks/dbgi/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8555,9 +9141,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+19.32%",
-      "market_cap": "$9,933,359",
+      "market_cap": "$10,841,898",
       "url": "https://www.nasdaq.com/market-activity/stocks/dcm/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8570,9 +9156,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-15.94%",
-      "market_cap": "$12,055,749",
+      "market_cap": "$13,305,975",
       "url": "https://www.nasdaq.com/market-activity/stocks/eonr/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8585,9 +9171,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+14.92%",
-      "market_cap": "$160,958,288",
+      "market_cap": "$162,926,736",
       "url": "https://www.nasdaq.com/market-activity/stocks/epsn/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8615,9 +9201,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-4.22%",
-      "market_cap": "$80,714,216",
+      "market_cap": "$95,234,032",
       "url": "https://www.nasdaq.com/market-activity/stocks/htlm/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8660,9 +9246,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+5.09%",
-      "market_cap": "$1,753,475",
+      "market_cap": "$1,785,708",
       "url": "https://www.nasdaq.com/market-activity/stocks/kala/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8675,9 +9261,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+10.66%",
-      "market_cap": "$4,567,047",
+      "market_cap": "$5,090,914",
       "url": "https://www.nasdaq.com/market-activity/stocks/limn/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8690,9 +9276,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+2.43%",
-      "market_cap": "$18,317,984",
+      "market_cap": "$17,853,784",
       "url": "https://www.nasdaq.com/market-activity/stocks/locl/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8735,9 +9321,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+7.98%",
-      "market_cap": "$4,704,214",
+      "market_cap": "$4,881,731",
       "url": "https://www.nasdaq.com/market-activity/stocks/niki/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8750,9 +9336,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-12.56%",
-      "market_cap": "$37,464,904",
+      "market_cap": "$41,232,324",
       "url": "https://www.nasdaq.com/market-activity/stocks/ofal/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8765,9 +9351,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-6.41%",
-      "market_cap": "$3,929,517",
+      "market_cap": "$3,820,364",
       "url": "https://www.nasdaq.com/market-activity/stocks/olb/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8780,9 +9366,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-18.57%",
-      "market_cap": "$1,688,300",
+      "market_cap": "$1,640,487",
       "url": "https://www.nasdaq.com/market-activity/stocks/pola/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8795,9 +9381,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-1.20%",
-      "market_cap": "$11,842,070",
+      "market_cap": "$11,687,009",
       "url": "https://www.nasdaq.com/market-activity/stocks/soar/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8812,7 +9398,7 @@
       "next_day_change_pct": "+16.48%",
       "market_cap": "$3,047,378",
       "url": "https://www.nasdaq.com/market-activity/stocks/sonm/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8825,9 +9411,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+0.80%",
-      "market_cap": "$42,445,624",
+      "market_cap": "$41,812,108",
       "url": "https://www.nasdaq.com/market-activity/stocks/sowg/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8840,9 +9426,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+8.00%",
-      "market_cap": "$43,216,656",
+      "market_cap": "$43,233,280",
       "url": "https://www.nasdaq.com/market-activity/stocks/thch/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8870,9 +9456,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-3.64%",
-      "market_cap": "$1,347,960",
+      "market_cap": "$1,336,488",
       "url": "https://www.nasdaq.com/market-activity/stocks/vbio/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8887,7 +9473,7 @@
       "next_day_change_pct": "+3.48%",
       "market_cap": "$1,803,229",
       "url": "https://www.nasdaq.com/market-activity/stocks/worx/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8900,9 +9486,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-7.44%",
-      "market_cap": "$5,151,128",
+      "market_cap": "$5,310,442",
       "url": "https://www.nasdaq.com/market-activity/stocks/xwel/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8915,9 +9501,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-11.65%",
-      "market_cap": "$80,911,656",
+      "market_cap": "$99,542,624",
       "url": "https://www.nasdaq.com/market-activity/stocks/zsqr/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -8930,9 +9516,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-12.92%",
-      "market_cap": "$42,753,792",
+      "market_cap": "$39,603,516",
       "url": "https://www.nasdaq.com/market-activity/stocks/zstk/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -9230,9 +9816,9 @@
       "eps_surprise_pct": "-",
       "result_status": "예정",
       "next_day_change_pct": "+0.40%",
-      "market_cap": "$1,035,417,790",
+      "market_cap": "$1,025,500,030",
       "url": "https://www.nasdaq.com/market-activity/stocks/fsco/earnings",
-      "collected_at": "2026-12-03T16:00:26.588969+09:00"
+      "collected_at": "2026-12-04T06:30:26.958079+09:00"
     },
     {
       "event_date": "2026-11-23",
@@ -9470,9 +10056,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-3.90%",
-      "market_cap": "$37,982,300",
+      "market_cap": "$40,182,048",
       "url": "https://www.nasdaq.com/market-activity/stocks/zepp/earnings",
-      "collected_at": "2026-12-03T16:00:26.338357+09:00"
+      "collected_at": "2026-12-04T06:30:26.677088+09:00"
     },
     {
       "event_date": "2026-11-22",
@@ -10025,9 +10611,9 @@
       "eps_surprise_pct": "39.52",
       "result_status": "Beat",
       "next_day_change_pct": "-3.25%",
-      "market_cap": "$12,387,497,000",
+      "market_cap": "$12,651,437,100",
       "url": "https://www.nasdaq.com/market-activity/stocks/bj/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10085,9 +10671,9 @@
       "eps_surprise_pct": "24.81",
       "result_status": "Beat",
       "next_day_change_pct": "",
-      "market_cap": "$10,735,242,200",
+      "market_cap": "$10,949,832,700",
       "url": "https://www.nasdaq.com/market-activity/stocks/mog.a/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10265,9 +10851,9 @@
       "eps_surprise_pct": "-11.11",
       "result_status": "Miss",
       "next_day_change_pct": "+5.13%",
-      "market_cap": "$55,345,824",
+      "market_cap": "$51,495,680",
       "url": "https://www.nasdaq.com/market-activity/stocks/mnts/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10355,9 +10941,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-9.32%",
-      "market_cap": "$2,672,258",
+      "market_cap": "$2,308,908",
       "url": "https://www.nasdaq.com/market-activity/stocks/amss/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10400,9 +10986,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+2.79%",
-      "market_cap": "$2,212,459,010",
+      "market_cap": "$2,149,613,820",
       "url": "https://www.nasdaq.com/market-activity/stocks/bke/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10475,9 +11061,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+4.73%",
-      "market_cap": "$110,965,136",
+      "market_cap": "$108,418,392",
       "url": "https://www.nasdaq.com/market-activity/stocks/dlng/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10492,7 +11078,7 @@
       "next_day_change_pct": "-2.68%",
       "market_cap": "$6,704,014",
       "url": "https://www.nasdaq.com/market-activity/stocks/eqs/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10505,9 +11091,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+2.74%",
-      "market_cap": "$11,002,022,900",
+      "market_cap": "$10,872,901,600",
       "url": "https://www.nasdaq.com/market-activity/stocks/fro/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10520,9 +11106,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+20.45%",
-      "market_cap": "$159,987,456",
+      "market_cap": "$163,487,184",
       "url": "https://www.nasdaq.com/market-activity/stocks/fufu/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10535,9 +11121,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+1.11%",
-      "market_cap": "$97,920,856",
+      "market_cap": "$97,123,768",
       "url": "https://www.nasdaq.com/market-activity/stocks/ghg/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10550,9 +11136,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+10.09%",
-      "market_cap": "$6,765,775",
+      "market_cap": "$6,206,017",
       "url": "https://www.nasdaq.com/market-activity/stocks/gits/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10565,9 +11151,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+9.52%",
-      "market_cap": "$8,155,204,600",
+      "market_cap": "$8,177,954,800",
       "url": "https://www.nasdaq.com/market-activity/stocks/iesc/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10595,9 +11181,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "",
-      "market_cap": "$10,735,242,200",
+      "market_cap": "$10,949,832,700",
       "url": "https://www.nasdaq.com/market-activity/stocks/mog.b/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10640,9 +11226,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-8.16%",
-      "market_cap": "$4,001,878",
+      "market_cap": "$2,312,913",
       "url": "https://www.nasdaq.com/market-activity/stocks/olox/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10670,9 +11256,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+10.71%",
-      "market_cap": "$1,992,274,940",
+      "market_cap": "$1,980,052,350",
       "url": "https://www.nasdaq.com/market-activity/stocks/rlx/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10745,9 +11331,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+2.92%",
-      "market_cap": "$11,723,594",
+      "market_cap": "$11,788,725",
       "url": "https://www.nasdaq.com/market-activity/stocks/sune/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10775,9 +11361,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "-16.09%",
-      "market_cap": "$938,928",
+      "market_cap": "$912,727",
       "url": "https://www.nasdaq.com/market-activity/stocks/vivk/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10790,9 +11376,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+4.86%",
-      "market_cap": "$1,113,051,520",
+      "market_cap": "$1,092,936,060",
       "url": "https://www.nasdaq.com/market-activity/stocks/wrd/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -10805,9 +11391,9 @@
       "eps_surprise_pct": "-",
       "result_status": "실제치 발표",
       "next_day_change_pct": "+2.93%",
-      "market_cap": "$17,356,408",
+      "market_cap": "$13,380,491",
       "url": "https://www.nasdaq.com/market-activity/stocks/xcur/earnings",
-      "collected_at": "2026-12-03T16:00:25.339062+09:00"
+      "collected_at": "2026-12-04T06:30:26.057863+09:00"
     },
     {
       "event_date": "2026-11-20",
@@ -44452,591 +45038,6 @@
       "next_day_change_pct": "-4.97%",
       "market_cap": "$376,372,864",
       "url": "https://www.nasdaq.com/market-activity/stocks/hive/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "HPK",
-      "company": "HighPeak Energy, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.06",
-      "eps_actual": "0.31",
-      "eps_surprise_pct": "416.67",
-      "result_status": "Beat",
-      "next_day_change_pct": "+0.89%",
-      "market_cap": "$898,430,660",
-      "url": "https://www.nasdaq.com/market-activity/stocks/hpk/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "HYPR",
-      "company": "Hyperfine, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.08",
-      "eps_actual": "-0.07",
-      "eps_surprise_pct": "12.5",
-      "result_status": "Beat",
-      "next_day_change_pct": "-3.68%",
-      "market_cap": "$55,658,984",
-      "url": "https://www.nasdaq.com/market-activity/stocks/hypr/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "IMVT",
-      "company": "Immunovant, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.73",
-      "eps_actual": "-0.47",
-      "eps_surprise_pct": "35.62",
-      "result_status": "Beat",
-      "next_day_change_pct": "+1.59%",
-      "market_cap": "$6,729,941,000",
-      "url": "https://www.nasdaq.com/market-activity/stocks/imvt/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "INR",
-      "company": "Infinity Natural Resources, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.82",
-      "eps_actual": "2.20",
-      "eps_surprise_pct": "168.29",
-      "result_status": "Beat",
-      "next_day_change_pct": "-0.84%",
-      "market_cap": "$744,588,350",
-      "url": "https://www.nasdaq.com/market-activity/stocks/inr/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "IONS",
-      "company": "Ionis Pharmaceuticals, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-1.22",
-      "eps_actual": "-0.66",
-      "eps_surprise_pct": "45.9",
-      "result_status": "Beat",
-      "next_day_change_pct": "-9.06%",
-      "market_cap": "$4,533,357,600",
-      "url": "https://www.nasdaq.com/market-activity/stocks/ions/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "KGS",
-      "company": "Kodiak Gas Services, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.64",
-      "eps_actual": "0.70",
-      "eps_surprise_pct": "9.37",
-      "result_status": "Beat",
-      "next_day_change_pct": "-5.40%",
-      "market_cap": "$4,327,804,400",
-      "url": "https://www.nasdaq.com/market-activity/stocks/kgs/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "KKR",
-      "company": "KKR & Co. Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "1.41",
-      "eps_actual": "1.62",
-      "eps_surprise_pct": "14.89",
-      "result_status": "Beat",
-      "next_day_change_pct": "+2.81%",
-      "market_cap": "$82,192,818,000",
-      "url": "https://www.nasdaq.com/market-activity/stocks/kkr/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "KMDA",
-      "company": "Kamada Ltd.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.13",
-      "eps_actual": "0.14",
-      "eps_surprise_pct": "7.69",
-      "result_status": "Beat",
-      "next_day_change_pct": "+5.06%",
-      "market_cap": "$451,871,680",
-      "url": "https://www.nasdaq.com/market-activity/stocks/kmda/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "KMPR",
-      "company": "Kemper Corporation",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.66",
-      "eps_actual": "1.01",
-      "eps_surprise_pct": "53.03",
-      "result_status": "Beat",
-      "next_day_change_pct": "+3.74%",
-      "market_cap": "$1,898,531,070",
-      "url": "https://www.nasdaq.com/market-activity/stocks/kmpr/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "KYNB",
-      "company": "Kyntra Bio, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-3.66",
-      "eps_actual": "-1.61",
-      "eps_surprise_pct": "-",
-      "result_status": "Beat",
-      "next_day_change_pct": "-8.46%",
-      "market_cap": "$14,455,373",
-      "url": "https://www.nasdaq.com/market-activity/stocks/kynb/earnings",
-      "collected_at": "2026-11-12T16:00:32.877074+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "LCID",
-      "company": "Lucid Group, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-2.78",
-      "eps_actual": "-2.74",
-      "eps_surprise_pct": "1.44",
-      "result_status": "Beat",
-      "next_day_change_pct": "+4.72%",
-      "market_cap": "$1,105,545,340",
-      "url": "https://www.nasdaq.com/market-activity/stocks/lcid/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "LFMD",
-      "company": "LifeMD, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "BMO",
-      "eps_estimate": "-0.14",
-      "eps_actual": "-0.10",
-      "eps_surprise_pct": "-",
-      "result_status": "Beat",
-      "next_day_change_pct": "-17.14%",
-      "market_cap": "$114,235,984",
-      "url": "https://www.nasdaq.com/market-activity/stocks/lfmd/earnings",
-      "collected_at": "2026-11-10T16:00:33.770786+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "LFVN",
-      "company": "Lifevantage Corporation",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.03",
-      "eps_actual": "0.05",
-      "eps_surprise_pct": "66.67",
-      "result_status": "Beat",
-      "next_day_change_pct": "-13.80%",
-      "market_cap": "$62,016,060",
-      "url": "https://www.nasdaq.com/market-activity/stocks/lfvn/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "LINC",
-      "company": "Lincoln Educational Services Corporation",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.12",
-      "eps_actual": "0.15",
-      "eps_surprise_pct": "25",
-      "result_status": "Beat",
-      "next_day_change_pct": "+4.55%",
-      "market_cap": "$671,037,700",
-      "url": "https://www.nasdaq.com/market-activity/stocks/linc/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "LINE",
-      "company": "Lineage, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.58",
-      "eps_actual": "0.73",
-      "eps_surprise_pct": "25.86",
-      "result_status": "Beat",
-      "next_day_change_pct": "-12.05%",
-      "market_cap": "$7,379,113,500",
-      "url": "https://www.nasdaq.com/market-activity/stocks/line/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "MAIA",
-      "company": "MAIA Biotechnology, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.13",
-      "eps_actual": "-0.12",
-      "eps_surprise_pct": "7.69",
-      "result_status": "Beat",
-      "next_day_change_pct": "-3.67%",
-      "market_cap": "$70,395,352",
-      "url": "https://www.nasdaq.com/market-activity/stocks/maia/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "MARA",
-      "company": "MARA Holdings, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.58",
-      "eps_actual": "-0.50",
-      "eps_surprise_pct": "13.79",
-      "result_status": "Beat",
-      "next_day_change_pct": "+10.54%",
-      "market_cap": "$2,419,353,090",
-      "url": "https://www.nasdaq.com/market-activity/stocks/mara/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "MNDY",
-      "company": "monday.com Ltd.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.49",
-      "eps_actual": "1.45",
-      "eps_surprise_pct": "195.92",
-      "result_status": "Beat",
-      "next_day_change_pct": "-4.44%",
-      "market_cap": "$2,999,195,390",
-      "url": "https://www.nasdaq.com/market-activity/stocks/mndy/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "MRT",
-      "company": "Marti Technologies, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.04",
-      "eps_actual": "-0.01",
-      "eps_surprise_pct": "75",
-      "result_status": "Beat",
-      "next_day_change_pct": "-3.23%",
-      "market_cap": "$174,666,736",
-      "url": "https://www.nasdaq.com/market-activity/stocks/mrt/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "MYO",
-      "company": "Myomo Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.08",
-      "eps_actual": "-0.07",
-      "eps_surprise_pct": "12.5",
-      "result_status": "Beat",
-      "next_day_change_pct": "-9.29%",
-      "market_cap": "$33,683,304",
-      "url": "https://www.nasdaq.com/market-activity/stocks/myo/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "NESR",
-      "company": "National Energy Services Reunited Corp",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.36",
-      "eps_actual": "0.38",
-      "eps_surprise_pct": "5.56",
-      "result_status": "Beat",
-      "next_day_change_pct": "+4.25%",
-      "market_cap": "$2,039,399,810",
-      "url": "https://www.nasdaq.com/market-activity/stocks/nesr/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "NGNE",
-      "company": "Neurogene Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-1.49",
-      "eps_actual": "-1.05",
-      "eps_surprise_pct": "29.53",
-      "result_status": "Beat",
-      "next_day_change_pct": "-2.77%",
-      "market_cap": "$474,671,744",
-      "url": "https://www.nasdaq.com/market-activity/stocks/ngne/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "NGS",
-      "company": "Natural Gas Services Group, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.45",
-      "eps_actual": "0.48",
-      "eps_surprise_pct": "6.67",
-      "result_status": "Beat",
-      "next_day_change_pct": "-1.14%",
-      "market_cap": "$371,937,888",
-      "url": "https://www.nasdaq.com/market-activity/stocks/ngs/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "NINE",
-      "company": "Nine Energy Service, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.41",
-      "eps_actual": "-0.36",
-      "eps_surprise_pct": "12.2",
-      "result_status": "Beat",
-      "next_day_change_pct": "+8.85%",
-      "market_cap": "$88,163,936",
-      "url": "https://www.nasdaq.com/market-activity/stocks/nine/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "NOVT",
-      "company": "Novanta Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.97",
-      "eps_actual": "1.05",
-      "eps_surprise_pct": "8.25",
-      "result_status": "Beat",
-      "next_day_change_pct": "-15.26%",
-      "market_cap": "$4,344,975,400",
-      "url": "https://www.nasdaq.com/market-activity/stocks/novt/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "NRDY",
-      "company": "Nerdy Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-1.50",
-      "eps_actual": "-1.01",
-      "eps_surprise_pct": "32.67",
-      "result_status": "Beat",
-      "next_day_change_pct": "-16.91%",
-      "market_cap": "$62,438,928",
-      "url": "https://www.nasdaq.com/market-activity/stocks/nrdy/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "NRG",
-      "company": "NRG Energy, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "3.44",
-      "eps_actual": "4.68",
-      "eps_surprise_pct": "36.05",
-      "result_status": "Beat",
-      "next_day_change_pct": "-0.30%",
-      "market_cap": "$19,710,496,800",
-      "url": "https://www.nasdaq.com/market-activity/stocks/nrg/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "OFIX",
-      "company": "Orthofix Medical Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.31",
-      "eps_actual": "-0.15",
-      "eps_surprise_pct": "51.61",
-      "result_status": "Beat",
-      "next_day_change_pct": "-9.87%",
-      "market_cap": "$258,417,136",
-      "url": "https://www.nasdaq.com/market-activity/stocks/ofix/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "OLMA",
-      "company": "Olema Pharmaceuticals, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.60",
-      "eps_actual": "-0.49",
-      "eps_surprise_pct": "-",
-      "result_status": "Beat",
-      "next_day_change_pct": "-1.22%",
-      "market_cap": "$643,982,400",
-      "url": "https://www.nasdaq.com/market-activity/stocks/olma/earnings",
-      "collected_at": "2026-11-11T16:00:33.901875+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "ONTO",
-      "company": "Onto Innovation Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "2.27",
-      "eps_actual": "2.44",
-      "eps_surprise_pct": "7.49",
-      "result_status": "Beat",
-      "next_day_change_pct": "+1.79%",
-      "market_cap": "$9,617,092,600",
-      "url": "https://www.nasdaq.com/market-activity/stocks/onto/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "ORKA",
-      "company": "Oruka Therapeutics, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.68",
-      "eps_actual": "-0.63",
-      "eps_surprise_pct": "7.35",
-      "result_status": "Beat",
-      "next_day_change_pct": "+4.72%",
-      "market_cap": "$6,617,427,500",
-      "url": "https://www.nasdaq.com/market-activity/stocks/orka/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "OSG",
-      "company": "Octave Specialty Group, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.06",
-      "eps_actual": "-0.03",
-      "eps_surprise_pct": "50",
-      "result_status": "Beat",
-      "next_day_change_pct": "+2.66%",
-      "market_cap": "$211,337,088",
-      "url": "https://www.nasdaq.com/market-activity/stocks/osg/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "OSUR",
-      "company": "OraSure Technologies, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.22",
-      "eps_actual": "-0.18",
-      "eps_surprise_pct": "18.18",
-      "result_status": "Beat",
-      "next_day_change_pct": "-5.67%",
-      "market_cap": "$249,260,624",
-      "url": "https://www.nasdaq.com/market-activity/stocks/osur/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "OXY",
-      "company": "Occidental Petroleum Corporation",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "1.43",
-      "eps_actual": "1.91",
-      "eps_surprise_pct": "33.57",
-      "result_status": "Beat",
-      "next_day_change_pct": "+2.04%",
-      "market_cap": "$53,804,335,000",
-      "url": "https://www.nasdaq.com/market-activity/stocks/oxy/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "PAYS",
-      "company": "Paysign, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0.10",
-      "eps_actual": "0.11",
-      "eps_surprise_pct": "10",
-      "result_status": "Beat",
-      "next_day_change_pct": "-18.94%",
-      "market_cap": "$571,954,620",
-      "url": "https://www.nasdaq.com/market-activity/stocks/pays/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "PRAX",
-      "company": "Praxis Precision Medicines, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-3.68",
-      "eps_actual": "-3.23",
-      "eps_surprise_pct": "12.23",
-      "result_status": "Beat",
-      "next_day_change_pct": "+1.39%",
-      "market_cap": "$8,690,138,100",
-      "url": "https://www.nasdaq.com/market-activity/stocks/prax/earnings",
-      "collected_at": "2026-11-23T16:00:28.648663+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "PROK",
-      "company": "ProKidney Corp.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.13",
-      "eps_actual": "-0.12",
-      "eps_surprise_pct": "-",
-      "result_status": "Beat",
-      "next_day_change_pct": "-3.48%",
-      "market_cap": "$335,632,032",
-      "url": "https://www.nasdaq.com/market-activity/stocks/prok/earnings",
-      "collected_at": "2026-11-12T16:00:32.877074+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "PRSO",
-      "company": "Peraso Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "-0.19",
-      "eps_actual": "-0.17",
-      "eps_surprise_pct": "-",
-      "result_status": "Beat",
-      "next_day_change_pct": "-2.78%",
-      "market_cap": "$6,566,061",
-      "url": "https://www.nasdaq.com/market-activity/stocks/prso/earnings",
-      "collected_at": "2026-11-11T16:00:33.901875+09:00"
-    },
-    {
-      "event_date": "2026-11-09",
-      "ticker": "PUBM",
-      "company": "PubMatic, Inc.",
-      "event_name": "Earnings Sep/2026",
-      "earnings_call_time": "TAS",
-      "eps_estimate": "0",
-      "eps_actual": "0.11",
-      "eps_surprise_pct": "-",
-      "result_status": "Beat",
-      "next_day_change_pct": "-10.90%",
-      "market_cap": "$907,607,300",
-      "url": "https://www.nasdaq.com/market-activity/stocks/pubm/earnings",
       "collected_at": "2026-11-23T16:00:28.648663+09:00"
     }
   ]
