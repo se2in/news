@@ -1,150 +1,157 @@
 {
-  "generated_at": "2026-12-11T06:32:11.234641+09:00",
+  "generated_at": "2026-12-11T10:21:26.683392+09:00",
   "market_trends": [
     {
-      "name": "Dow 지수",
-      "value": "49,148.59",
-      "change": "-1,586.58 (-3.13%)",
-      "timestamp": "2026-12-11T06:20:00+09:00",
-      "url": "https://finance.yahoo.com/quote/%5EDJI"
+      "name": "KOSPI 지수",
+      "value": "5,160.95",
+      "change": "-190.14 (-3.55%) 하락",
+      "timestamp": "2026-12-11T10:19:00+09:00",
+      "url": "https://stock.naver.com/domestic/index/KOSPI/price"
     },
     {
-      "name": "Nasdaq 지수",
-      "value": "23,334.34",
-      "change": "-729.04 (-3.03%)",
-      "timestamp": "2026-12-11T06:30:01+09:00",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC"
+      "name": "KOSDAQ 지수",
+      "value": "716.53",
+      "change": "-17.25 (-2.35%) 하락",
+      "timestamp": "2026-12-11T10:19:00+09:00",
+      "url": "https://stock.naver.com/domestic/index/KOSDAQ/price"
     },
     {
-      "name": "EWY",
-      "value": "142.90",
-      "change": "-7.96 (-5.28%)",
-      "timestamp": "2026-12-11T06:00:00+09:00",
-      "url": "https://finance.yahoo.com/quote/EWY"
+      "name": "미국 나스닥 선물 지수",
+      "value": "25,857.25",
+      "change": "-157.75 (-0.61%)",
+      "timestamp": "2026-12-11T10:10:01+09:00",
+      "url": "https://finance.yahoo.com/quote/NQ=F"
     },
     {
-      "name": "한국 야간선물",
-      "value": "",
-      "change": "확인 필요",
-      "timestamp": "",
-      "url": "https://sonmul.kro.kr/"
+      "name": "KOSPI 투자자별 매매동향",
+      "value": "개인 +9,055억 / 외국인 -8,752억 / 기관 -2,646억",
+      "change": "",
+      "timestamp": "2026-12-11",
+      "url": "https://stock.naver.com/domestic/index/KOSPI/price"
+    },
+    {
+      "name": "KOSDAQ 투자자별 매매동향",
+      "value": "개인 +2,161억 / 외국인 -1,579억 / 기관 -453억",
+      "change": "",
+      "timestamp": "2026-12-11",
+      "url": "https://stock.naver.com/domestic/index/KOSDAQ/price"
     }
   ],
   "featured_stocks": {
-    "session": "korea_last_session",
-    "title": "한국 특징주 (휴장 - 마지막 거래일 2026-12-10 기준)",
+    "session": "korea_regular",
+    "title": "한국 장중 특징주",
     "description": "네이버 증권 상승률 상위 종목 기준",
-    "trade_date": "2026-12-10",
+    "trade_date": "2026-12-11",
     "stocks": [
       {
         "market": "KOSPI",
-        "name": "깨끗한나라우",
-        "code": "004545",
-        "price": "6,370",
-        "change": "+1,465",
-        "change_pct": "+29.87%",
-        "volume": "47,464",
-        "url": "https://finance.naver.com/item/main.naver?code=004545",
-        "markdown": "[깨끗한나라우](https://finance.naver.com/item/main.naver?code=004545)"
+        "name": "동양우",
+        "code": "001525",
+        "price": "7,900",
+        "change": "+1,100",
+        "change_pct": "+16.18%",
+        "volume": "21,693",
+        "url": "https://finance.naver.com/item/main.naver?code=001525",
+        "markdown": "[동양우](https://finance.naver.com/item/main.naver?code=001525)"
       },
       {
         "market": "KOSPI",
-        "name": "에스엠벡셀",
-        "code": "010580",
-        "price": "2,500",
-        "change": "+190",
-        "change_pct": "+8.23%",
-        "volume": "376,522",
-        "url": "https://finance.naver.com/item/main.naver?code=010580",
-        "markdown": "[에스엠벡셀](https://finance.naver.com/item/main.naver?code=010580)"
+        "name": "서연이화",
+        "code": "200880",
+        "price": "10,600",
+        "change": "+1,280",
+        "change_pct": "+13.73%",
+        "volume": "633,080",
+        "url": "https://finance.naver.com/item/main.naver?code=200880",
+        "markdown": "[서연이화](https://finance.naver.com/item/main.naver?code=200880)"
       },
       {
-        "market": "KOSPI",
-        "name": "LG이노텍",
-        "code": "011070",
-        "price": "331,500",
-        "change": "+24,000",
-        "change_pct": "+7.80%",
-        "volume": "280,631",
-        "url": "https://finance.naver.com/item/main.naver?code=011070",
-        "markdown": "[LG이노텍](https://finance.naver.com/item/main.naver?code=011070)"
+        "market": "KOSDAQ",
+        "name": "엔키화이트햇",
+        "code": "0091L0",
+        "price": "52,500",
+        "change": "+36,000",
+        "change_pct": "+218.18%",
+        "volume": "10,222,245",
+        "url": "https://finance.naver.com/item/main.naver?code=0091L0",
+        "markdown": "[엔키화이트햇](https://finance.naver.com/item/main.naver?code=0091L0)"
       },
       {
-        "market": "KOSPI",
-        "name": "MH머트리얼즈",
-        "code": "001080",
-        "price": "5,860",
-        "change": "+390",
-        "change_pct": "+7.13%",
-        "volume": "307,548",
-        "url": "https://finance.naver.com/item/main.naver?code=001080",
-        "markdown": "[MH머트리얼즈](https://finance.naver.com/item/main.naver?code=001080)"
+        "market": "KOSDAQ",
+        "name": "이스트에이드",
+        "code": "239340",
+        "price": "3,250",
+        "change": "+750",
+        "change_pct": "+30.00%",
+        "volume": "307,778",
+        "url": "https://finance.naver.com/item/main.naver?code=239340",
+        "markdown": "[이스트에이드](https://finance.naver.com/item/main.naver?code=239340)"
       },
       {
-        "market": "KOSPI",
-        "name": "화신",
-        "code": "010690",
-        "price": "7,080",
-        "change": "+470",
-        "change_pct": "+7.11%",
-        "volume": "1,151,027",
-        "url": "https://finance.naver.com/item/main.naver?code=010690",
-        "markdown": "[화신](https://finance.naver.com/item/main.naver?code=010690)"
+        "market": "KOSDAQ",
+        "name": "한국피아이엠",
+        "code": "448900",
+        "price": "88,000",
+        "change": "+17,200",
+        "change_pct": "+24.29%",
+        "volume": "1,023,555",
+        "url": "https://finance.naver.com/item/main.naver?code=448900",
+        "markdown": "[한국피아이엠](https://finance.naver.com/item/main.naver?code=448900)"
       },
       {
-        "market": "KOSPI",
-        "name": "디아이씨",
-        "code": "092200",
-        "price": "6,040",
-        "change": "+400",
-        "change_pct": "+7.09%",
-        "volume": "1,774,104",
-        "url": "https://finance.naver.com/item/main.naver?code=092200",
-        "markdown": "[디아이씨](https://finance.naver.com/item/main.naver?code=092200)"
+        "market": "KOSDAQ",
+        "name": "TS트릴리온",
+        "code": "317240",
+        "price": "4,370",
+        "change": "+750",
+        "change_pct": "+20.72%",
+        "volume": "509,084",
+        "url": "https://finance.naver.com/item/main.naver?code=317240",
+        "markdown": "[TS트릴리온](https://finance.naver.com/item/main.naver?code=317240)"
       },
       {
-        "market": "KOSPI",
-        "name": "케이씨텍",
-        "code": "281820",
-        "price": "100,800",
-        "change": "+6,600",
-        "change_pct": "+7.01%",
-        "volume": "182,307",
-        "url": "https://finance.naver.com/item/main.naver?code=281820",
-        "markdown": "[케이씨텍](https://finance.naver.com/item/main.naver?code=281820)"
+        "market": "KOSDAQ",
+        "name": "화신정공",
+        "code": "126640",
+        "price": "3,630",
+        "change": "+590",
+        "change_pct": "+19.41%",
+        "volume": "13,494,234",
+        "url": "https://finance.naver.com/item/main.naver?code=126640",
+        "markdown": "[화신정공](https://finance.naver.com/item/main.naver?code=126640)"
       },
       {
-        "market": "KOSPI",
-        "name": "삼성에스디에스",
-        "code": "018260",
-        "price": "297,000",
-        "change": "+19,000",
-        "change_pct": "+6.83%",
-        "volume": "977,420",
-        "url": "https://finance.naver.com/item/main.naver?code=018260",
-        "markdown": "[삼성에스디에스](https://finance.naver.com/item/main.naver?code=018260)"
+        "market": "KOSDAQ",
+        "name": "애니플러스",
+        "code": "310200",
+        "price": "2,855",
+        "change": "+380",
+        "change_pct": "+15.35%",
+        "volume": "3,966,856",
+        "url": "https://finance.naver.com/item/main.naver?code=310200",
+        "markdown": "[애니플러스](https://finance.naver.com/item/main.naver?code=310200)"
       },
       {
-        "market": "KOSPI",
-        "name": "코리아써키트",
-        "code": "007810",
-        "price": "78,200",
-        "change": "+5,000",
-        "change_pct": "+6.83%",
-        "volume": "335,810",
-        "url": "https://finance.naver.com/item/main.naver?code=007810",
-        "markdown": "[코리아써키트](https://finance.naver.com/item/main.naver?code=007810)"
+        "market": "KOSDAQ",
+        "name": "하이젠알앤엠",
+        "code": "160190",
+        "price": "29,350",
+        "change": "+4,050",
+        "change_pct": "+16.01%",
+        "volume": "680,183",
+        "url": "https://finance.naver.com/item/main.naver?code=160190",
+        "markdown": "[하이젠알앤엠](https://finance.naver.com/item/main.naver?code=160190)"
       },
       {
-        "market": "KOSPI",
-        "name": "아이티센씨티에스",
-        "code": "031820",
-        "price": "6,890",
-        "change": "+440",
-        "change_pct": "+6.82%",
-        "volume": "952,239",
-        "url": "https://finance.naver.com/item/main.naver?code=031820",
-        "markdown": "[아이티센씨티에스](https://finance.naver.com/item/main.naver?code=031820)"
+        "market": "KOSDAQ",
+        "name": "브릴스",
+        "code": "468670",
+        "price": "14,870",
+        "change": "+1,950",
+        "change_pct": "+15.09%",
+        "volume": "1,514,318",
+        "url": "https://finance.naver.com/item/main.naver?code=468670",
+        "markdown": "[브릴스](https://finance.naver.com/item/main.naver?code=468670)"
       }
     ]
   },
@@ -152,71 +159,71 @@
     "naver": {
       "정치": [
         {
-          "headline": "장동혁 \"대한민국 민주주의 멈춰\"…정점식 \"헌재, 신속 결론 내려달라\"",
-          "url": "https://n.news.naver.com/mnews/article/448/0000656602",
+          "headline": "李 \"정년연장, 청년 목소리 충분히 반영하라…부동산 급격한 변동 유의해야\"(종합)",
+          "url": "https://n.news.naver.com/mnews/article/003/0014374827",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "李대통령 \"균형성장, 지방 배려 아닌 국가 생존 위한 핵심 전략\"",
-          "url": "https://n.news.naver.com/mnews/article/119/0003164986",
+          "headline": "北, 동해상에 탄도미사일 또 발사…G20 앞두고 무력시위",
+          "url": "https://n.news.naver.com/mnews/article/277/0005854878",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "이 대통령 \"강남 집값 하락세 확산…부동산 시장 변동성 유의해야\"",
-          "url": "https://n.news.naver.com/mnews/article/654/0000216290",
+          "headline": "주호영 \"순경 바로 위 계급은?\" 묻자 한준호 \"경위, 경감, 경정…\"",
+          "url": "https://n.news.naver.com/mnews/article/008/0005453501",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "​임웅순 “트럼프 재임 기간 중 미북 정상회담 개최 낙관…북한 입지 나아져”",
-          "url": "https://n.news.naver.com/mnews/article/056/0012310755",
+          "headline": "與윤리심판원, 21일 최민희 ‘당원권 정지 2년’ 중징계 재심",
+          "url": "https://n.news.naver.com/mnews/article/366/0001210907",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "최승호 PD “한준호, 작년 뉴스타파 ‘김병기 비리 보도’ 무마 청탁”",
-          "url": "https://n.news.naver.com/mnews/article/028/0002836252",
+          "headline": "北 김여정, 핵보유 의지 재천명 …\"천번 만번 비핵화 외쳐도 현실 못 바꿔\"",
+          "url": "https://n.news.naver.com/mnews/article/421/0009339123",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "[속보] 탄핵소추안, 與주도로 가결…조희대 대법원장 직무정지",
-          "url": "https://n.news.naver.com/mnews/article/009/0005776333",
+          "headline": "李대통령 \"코스피 5000, 임기 말에나 갈 줄 알았다…지금은 조정 국면\"",
+          "url": "https://n.news.naver.com/mnews/article/586/0000144102",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "한준호 과거영상 틀더니…혁신당서도 청문회 도중 결국",
-          "url": "https://n.news.naver.com/mnews/article/055/0001409638",
+          "headline": "탄핵찬성 169표...'대법원장 탄핵' 국회 의결",
+          "url": "https://n.news.naver.com/mnews/article/014/0005617506",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "한미 핵협의그룹 개최…\"北비핵화 변함없는 공동목표\" 재확인",
-          "url": "https://n.news.naver.com/mnews/article/079/0004218817",
+          "headline": "의혹만 더한 한준호…‘김병기 보도’ 무마 시도에 골수 기증도 거짓",
+          "url": "https://n.news.naver.com/mnews/article/028/0002836373",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "집토끼 잡으려 강수…與 내부에서도 ‘총선 역풍’ 우려 고조",
-          "url": "https://n.news.naver.com/mnews/article/011/0004691683",
+          "headline": "'曺탄핵안 의결' 본회의 개의 지연…국힘, 의장실 앞 농성",
+          "url": "https://n.news.naver.com/mnews/article/001/0016492321",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "국회선 사상 초유의 대법원장 탄핵…李대통령은 청주 먹자골목서 '셀카'",
-          "url": "https://n.news.naver.com/mnews/article/088/0001045285",
+          "headline": "민주 \"역사적 사명으로 무거운 결단\" … 국힘 \"曺 탄핵 아닌 국민에 대한 탄핵\"",
+          "url": "https://n.news.naver.com/mnews/article/009/0005776369",
           "source": "naver",
           "score": "",
           "comments": ""
@@ -224,71 +231,71 @@
       ],
       "경제": [
         {
-          "headline": "새해 첫 순간, 잠실 하늘 가득 채울 불꽃…롯데월드타워서 맞는 2027년",
-          "url": "https://n.news.naver.com/mnews/article/003/0014374784",
+          "headline": "코오롱인더, 전자재료 사업 부문 IMM PE에 매각…2208억원 규모",
+          "url": "https://n.news.naver.com/mnews/article/421/0009338862",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "서울 아파트값 2주 연속 하락… 전셋값은 오름 폭 커져",
-          "url": "https://n.news.naver.com/mnews/article/023/0004014680",
+          "headline": "무신사 뷰티 성수, 개점 한 달 만에 거래액 18억 달성",
+          "url": "https://n.news.naver.com/mnews/article/092/0002449145",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "\"오늘만 이 금액\" 한방에 5억 뚝...서울 대단지 급매 우수수",
-          "url": "https://n.news.naver.com/mnews/article/008/0005453262",
+          "headline": "한국해양수산개발원, 북극 정책 연구·국제협력 기반 넓혔다",
+          "url": "https://n.news.naver.com/mnews/article/277/0005854510",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "주택공급 통합지원센터 11일 출범…정비사업 공사비 협상 단축",
-          "url": "https://n.news.naver.com/mnews/article/018/0006423400",
+          "headline": "여수 석유화학 구조재편 본격화…4사 총괄계약 의결",
+          "url": "https://n.news.naver.com/mnews/article/277/0005854897",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "체코 원전 시공사 재선정…'협상 결렬' 대우·두산도 참석",
-          "url": "https://n.news.naver.com/mnews/article/586/0000144053",
+          "headline": "내년 문화선도산단 4곳 공모…기반시설부터 문화프로그램까지 지원",
+          "url": "https://n.news.naver.com/mnews/article/018/0006423764",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "AMRO, 내년 한국 성장률…두달만에 2.7%→4% 상향",
-          "url": "https://n.news.naver.com/mnews/article/009/0005776305",
+          "headline": "내년 '주담대 문턱 더 높아진다'…고가주택 위험가중치 최대 4배",
+          "url": "https://n.news.naver.com/mnews/article/243/0000107003",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "KB금융, 손보 대표에 73년생 오병주 추천...카드·라이프·캐피탈은 연임",
-          "url": "https://n.news.naver.com/mnews/article/215/0001275719",
+          "headline": "‘청라 시대’ 연 하나금융, 인천 중소기업·소상공인 금융지원 확대",
+          "url": "https://n.news.naver.com/mnews/article/018/0006423865",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "출생 반등에 인구 감소 늦춰졌지만…50년 뒤 국민 절반이 고령층",
-          "url": "https://n.news.naver.com/mnews/article/666/0000136071",
+          "headline": "韓인구 2030년 5194만명 정점 찍고 감소",
+          "url": "https://n.news.naver.com/mnews/article/005/0001890603",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "구미 국가1산단, 조성 50년 만에 대변혁…첨단산업·문화·주거 융합단지로 탈바꿈",
-          "url": "https://n.news.naver.com/mnews/article/009/0005775937",
+          "headline": "체코 \"韓 두코바니 원전 차질 없을 것\"",
+          "url": "https://n.news.naver.com/mnews/article/015/0005364439",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "조원태 \"통합 후 미주·동남아 추가 취항…독점·운임 인상 의도 없어\"",
-          "url": "https://n.news.naver.com/mnews/article/421/0009338773",
+          "headline": "CPI 발표도 못 잠재운 美긴축 우려·AI 업계 자금난…코스피에 직격탄",
+          "url": "https://n.news.naver.com/mnews/article/277/0005855080",
           "source": "naver",
           "score": "",
           "comments": ""
@@ -296,71 +303,71 @@
       ],
       "사회": [
         {
-          "headline": "'대통령의 Y' 2회 공개 / 한준호 행정안전부 장관 후보자 인사청문회 / '주사액에 락스' 방사선사 구속 심사 / 디지털 온누리상품권 10% 특별 할인[투데이 라인업]",
-          "url": "https://n.news.naver.com/mnews/article/057/0001982009",
+          "headline": "대법, 이상민 前행안장관 내란 상고심 14일 선고...구속만료 나흘 전",
+          "url": "https://n.news.naver.com/mnews/article/014/0005617239",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "시도협, 지방재정 확충 4대 과제 건의",
-          "url": "https://n.news.naver.com/mnews/article/016/0002735442",
+          "headline": "용산구, 자원봉사자의 날 기념식 개최…봉사자 19명·단체 1곳 표창",
+          "url": "https://n.news.naver.com/mnews/article/016/0002735585",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "헌재로 넘어간 '대법원장 탄핵'…향후 절차는?",
-          "url": "https://n.news.naver.com/mnews/article/422/0000935116",
+          "headline": "'쉬워서 달려간' 사탐런의 역설…1등급만 5만명, 과탐의 4.6배(종합)",
+          "url": "https://n.news.naver.com/mnews/article/001/0016492121",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "‘쌍방울 대북송금 수사’ 박상용, 징계위 출석…“징계 부당성 소명할 것”",
-          "url": "https://n.news.naver.com/mnews/article/018/0006423524",
+          "headline": "양경수, 민주노총 위원장 당선…사상 첫 3선 위원장",
+          "url": "https://n.news.naver.com/mnews/article/056/0012311176",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "광주경찰청, 고향사랑기부금 15억 횡령 의혹 수사",
-          "url": "https://n.news.naver.com/mnews/article/277/0005854805",
+          "headline": "조희대 없는 대법원…'천대엽 대행' 체제, 무엇이 달라지나[Q&A]",
+          "url": "https://n.news.naver.com/mnews/article/586/0000144090",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "'정시 경쟁 본격화' 오늘 수능 채점 결과 발표…내일 성적표 배부",
-          "url": "https://n.news.naver.com/mnews/article/422/0000934906",
+          "headline": "'대북송금 수사' 박상용 검사, 법무부 징계위 출석...\"대통령 재판 무력화 명분 우려\"",
+          "url": "https://n.news.naver.com/mnews/article/437/0000524938",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "[속보]조희대, 19시9분 직무정지…취임 후 1095일만",
-          "url": "https://n.news.naver.com/mnews/article/021/0002839204",
+          "headline": "추미애, 이재명 대통령에 '재정 분권·국비 확대' 4대 현안 건의...\"공무원 월급도 못 담았다\"",
+          "url": "https://n.news.naver.com/mnews/article/014/0005617602",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "대전서 30대 여성 살해한 지성오, 강도살인 혐의로 송치",
-          "url": "https://n.news.naver.com/mnews/article/032/0003488194",
+          "headline": "하남시, 복합민원 원스톱 처리…행안부 공모서 대상",
+          "url": "https://n.news.naver.com/mnews/article/023/0004014638",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "통합 민원 행정서비스 우수 지방정부에 하남시 등 7곳 선정",
-          "url": "https://n.news.naver.com/mnews/article/016/0002735231",
+          "headline": "월 60만원 버는 대학생에 국민연금 9만원?…복지부 \"명백한 허위 정보\"",
+          "url": "https://n.news.naver.com/mnews/article/654/0000216393",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "'대법원장 탄핵 반대' 주장 50대, 국회 앞 차량서 분신 시도 [종합]",
-          "url": "https://n.news.naver.com/mnews/article/014/0005617335",
+          "headline": "조희대, 6가지 탄핵 사유 조목조목 반박…\"사법부 기능 차질\"",
+          "url": "https://n.news.naver.com/mnews/article/055/0001409615",
           "source": "naver",
           "score": "",
           "comments": ""
@@ -368,71 +375,71 @@
       ],
       "생활": [
         {
-          "headline": "전국 비·눈 대부분 그쳐…낮 최고 13도[내일 날씨]",
-          "url": "https://n.news.naver.com/mnews/article/008/0005453803",
+          "headline": "금요일 아침까지 중부지방 비·눈…빙판길 주의[날씨]",
+          "url": "https://n.news.naver.com/mnews/article/001/0016492805",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "주말엔 잠시 비 그치지만…다음 주도 겨울비 계속",
-          "url": "https://n.news.naver.com/mnews/article/028/0002836249",
+          "headline": "김윤지 한국콘텐츠진흥원장 \"K콘텐츠, 화제성 넘어 실질적 수익으로\"",
+          "url": "https://n.news.naver.com/mnews/article/014/0005617614",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "1900년전 얼굴 간직한 미라의 비밀 열린다",
-          "url": "https://n.news.naver.com/mnews/article/020/0003768950",
+          "headline": "당분간 큰 추위 없어…출근길 안개·살얼음 유의[날씨/XR]",
+          "url": "https://n.news.naver.com/mnews/article/055/0001409664",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "이례적 겨울비 내일 아침 그쳐…주말 다시 영하권[날씨]",
-          "url": "https://n.news.naver.com/mnews/article/422/0000935074",
+          "headline": "2026년 12월 11일[백운산 오늘의 운세]",
+          "url": "https://n.news.naver.com/mnews/article/469/0000970746",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "일주일 겨울비·폭설 그친다…아침 기온 0도까지 '뚝'(종합)",
-          "url": "https://n.news.naver.com/mnews/article/421/0009338876",
+          "headline": "출근길 도로 살얼음·빙판 주의...오늘 큰 추위 없어[날씨]",
+          "url": "https://n.news.naver.com/mnews/article/052/0002445266",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "APEC·세계유산위 만찬주 빚은 최경 보유자 별세",
-          "url": "https://n.news.naver.com/mnews/article/003/0014376470",
+          "headline": "국가유산청, 한지 유네스코 등재 기념행사 개최…전통 기술부터 현대 공예까지",
+          "url": "https://n.news.naver.com/mnews/article/092/0002449061",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "'제작할수록 손해' 넘자…콘진원 “내년 경쟁력은 연결·수익 전환”",
-          "url": "https://n.news.naver.com/mnews/article/030/0003495618",
+          "headline": "유엔이 뽑은 '최우수 관광마을', 인제·상주서 나왔다",
+          "url": "https://n.news.naver.com/mnews/article/008/0005454015",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "동영상뉴스 재생시간 01:28",
-          "url": "https://n.news.naver.com/mnews/article/422/0000935179",
+          "headline": "\"새벽 4시인데 이게 무슨 난리\"…사람들 발길 잡고 지갑도 연 '이것'",
+          "url": "https://n.news.naver.com/mnews/article/277/0005854951",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "이다희, 무결점 꿀피부 비결 있었네…“자기 전에 ‘이것’ 꼭 해”",
-          "url": "https://n.news.naver.com/mnews/article/296/0000108454",
+          "headline": "日 \"NO 재팬 한다며?\"...韓 맥도날드 치이카와 품절대란 꼬집어",
+          "url": "https://n.news.naver.com/mnews/article/092/0002449152",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "겨울 특수 녹아내린 스키장…리조트 업계 비상",
-          "url": "https://n.news.naver.com/mnews/article/018/0006423760",
+          "headline": "동영상뉴스 재생시간 01:26",
+          "url": "https://n.news.naver.com/mnews/article/056/0012311411",
           "source": "naver",
           "score": "",
           "comments": ""
@@ -440,71 +447,71 @@
       ],
       "IT": [
         {
-          "headline": "경남 창원에 피지컬AI 인재학교 문 열었다",
-          "url": "https://n.news.naver.com/mnews/article/009/0005776093",
+          "headline": "밤 12시 전 주문하면 아침 배송…네이버, 쿠팡에 도전장",
+          "url": "https://n.news.naver.com/mnews/article/025/0003571750",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "이스트시큐리티, PQC 전환 점검도구 무료 배포",
-          "url": "https://n.news.naver.com/mnews/article/421/0009337352",
+          "headline": "한컴, AI 직원이 업무 대신하는 '노마디안' 공개",
+          "url": "https://n.news.naver.com/mnews/article/001/0016493215",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "정부, LG 계열사 3곳 해킹 ‘중대사고’ 판단…민관조사단 구성, 본격 조사 착수",
-          "url": "https://n.news.naver.com/mnews/article/032/0003488295",
+          "headline": "카카오, 온디바이스 옴니모달 AI 모델 오픈소스 공개",
+          "url": "https://n.news.naver.com/mnews/article/421/0009339584",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "네이버, 2030년까지 대형 물류센터 10여곳 구축…쿠팡에 도전장",
-          "url": "https://n.news.naver.com/mnews/article/001/0016490628",
+          "headline": "출근 전 보고서 초안까지 뚝딱…앤트로픽 AI비서 '클로드 듀엣' 韓 출시",
+          "url": "https://n.news.naver.com/mnews/article/003/0014377408",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "이스트시큐리티, 양자내성암호 전환 점검도구 '무료' 배포",
-          "url": "https://n.news.naver.com/mnews/article/030/0003495305",
+          "headline": "\"닷새간 쿠폰 드려요\"…LGU+, 플러스 위크 운영",
+          "url": "https://n.news.naver.com/mnews/article/421/0009339446",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "원안위, 한울 6호기·월성 4호기 재가동 승인",
-          "url": "https://n.news.naver.com/mnews/article/056/0012311124",
+          "headline": "LG 계열사 3곳 사이버 침해사고…민관합동조사단 구성",
+          "url": "https://n.news.naver.com/mnews/article/056/0012311021",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "틱톡숍 내년 3월 한국 상륙…국내 이커머스 시장 도전장",
-          "url": "https://n.news.naver.com/mnews/article/009/0005776021",
+          "headline": "로봇 원격조작부터 가상 촉각까지…KAIST ‘아시아햅틱스 2026’ 7관왕",
+          "url": "https://n.news.naver.com/mnews/article/011/0004691807",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "울산서 온 14살 주하, 세계 1위 과학영재 됐다",
-          "url": "https://n.news.naver.com/mnews/article/009/0005776248",
+          "headline": "AI 만들던 기업이 로봇까지? 앤트로픽·오픈AI '새로운 전장' [IT+]",
+          "url": "https://n.news.naver.com/mnews/article/665/0000008749",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "中 딥시크 IPO 목표가 335조원…매출 250배 기업가치는 논란",
-          "url": "https://n.news.naver.com/mnews/article/138/0002251748",
+          "headline": "올트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청 9843건도 뚫려",
+          "url": "https://n.news.naver.com/mnews/article/003/0014377454",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "메타 ‘뮤즈’ 상륙… AI 비서 격전지 된 한국",
-          "url": "https://n.news.naver.com/mnews/article/022/0004182297",
+          "headline": "100만번 접었다 편 '아이폰 듀오'…내구성 논란 벗을까",
+          "url": "https://n.news.naver.com/mnews/article/003/0014377387",
           "source": "naver",
           "score": "",
           "comments": ""
@@ -512,71 +519,71 @@
       ],
       "세계": [
         {
-          "headline": "네타냐후 실각 초읽기…내일 아이젠코트 내각 표결",
-          "url": "https://n.news.naver.com/mnews/article/055/0001409448",
+          "headline": "美 타임 ‘올해의 인물’에 다리오 아모데이 앤트로픽 CEO",
+          "url": "https://n.news.naver.com/mnews/article/366/0001210914",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "엔비디아, 젠슨 황 연봉 1달러로 삭감…분기 보고서 지각 제출",
-          "url": "https://n.news.naver.com/mnews/article/056/0012310396",
+          "headline": "이스라엘 참모총장 출신 아이젠코트, 정권교체‥네타냐후 실각",
+          "url": "https://n.news.naver.com/mnews/article/214/0001541416",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "“위험한 AI 만들면 CEO 감옥 보낸다”…빅테크 떨게 한 美 차기 은행위원장의 초강수",
-          "url": "https://n.news.naver.com/mnews/article/016/0002735392",
+          "headline": "美 하원 '中자동차 수입 금지안' 가결",
+          "url": "https://n.news.naver.com/mnews/article/014/0005617532",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "트럼프, 해외주둔 미군 철수 가능성에 \"미국 더 안전하게 할 수도\"",
-          "url": "https://n.news.naver.com/mnews/article/052/0002445199",
+          "headline": "캐, 결국 '새 외교정책'…美의존↓ 유럽·중국 강화",
+          "url": "https://n.news.naver.com/mnews/article/374/0000548592",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "청소년 SNS 금지에도 81% 여전히 이용…호주 정부, 틱톡에 첫 벌금 부과",
-          "url": "https://n.news.naver.com/mnews/article/011/0004691742",
+          "headline": "미 FBI 국장, 트럼프 관세유예 날 '반도체X3 레버리지' 베팅",
+          "url": "https://n.news.naver.com/mnews/article/052/0002444977",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "푸틴 \"러 핵무기 보유량, 나토 비축량보다 훨씬 많아\" 강조(종합2보)",
-          "url": "https://n.news.naver.com/mnews/article/003/0014376883",
+          "headline": "EU, 디지털 유로 도입 합의…美 결제 시스템 의존도 낮춘다",
+          "url": "https://n.news.naver.com/mnews/article/421/0009339159",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "미, 실업급여 사이트에 대규모 사이버 공격…최소 17개 주",
-          "url": "https://n.news.naver.com/mnews/article/055/0001409483",
+          "headline": "엔비디아 11일 이끈 '임시 CEO'에 267억 보너스…\"시간당 1억\"",
+          "url": "https://n.news.naver.com/mnews/article/421/0009338431",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "뉴욕증시, CPI·브로드컴 실적 소화하며 혼조 출발",
-          "url": "https://n.news.naver.com/mnews/article/052/0002445204",
+          "headline": "美 금리인상 속 엔비디아에 안도…닛케이, 0.47%↑[Asia 오전]",
+          "url": "https://n.news.naver.com/mnews/article/008/0005453514",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사",
-          "url": "https://n.news.naver.com/mnews/article/119/0003164656",
+          "headline": "위성락 “한미 핵잠·농축·재처리 협의 신속 재개 합의…방미해 2차 회의 추진”",
+          "url": "https://n.news.naver.com/mnews/article/016/0002735586",
           "source": "naver",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "크림대교 피격 이후 러 공세 격화…우크라 민간시설 피해 속출",
-          "url": "https://n.news.naver.com/mnews/article/422/0000935053",
+          "headline": "일본, 비핵 3원칙에 첫 예외 추진···유사시 핵무기 반입 허용",
+          "url": "https://n.news.naver.com/mnews/article/032/0003488249",
           "source": "naver",
           "score": "",
           "comments": ""
@@ -732,8 +739,29 @@
     "yahoo": {
       "경제": [
         {
-          "headline": "How the Fed just crushed the stock market",
-          "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss",
+          "headline": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
+          "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
+          "source": "yahoo",
+          "score": "",
+          "comments": ""
+        },
+        {
+          "headline": "3 Stocks Tied To Risk Managed ETFs As Market Volatility Returns",
+          "url": "https://finance.yahoo.com/markets/options/articles/3-stocks-tied-risk-managed-001548403.html?.tsrc=rss",
+          "source": "yahoo",
+          "score": "",
+          "comments": ""
+        },
+        {
+          "headline": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
+          "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua?.tsrc=rss",
+          "source": "yahoo",
+          "score": "",
+          "comments": ""
+        },
+        {
+          "headline": "Putin Once Said 'Nothing Can Prevent' Friendly Ties With Saudi Arabia. The Iran War Is Now Testing Their Oil Alliance.",
+          "url": "https://www.ibtimes.com/russia-iran-ties-pressure-saudi-oil-partnership-3810755?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
@@ -746,6 +774,13 @@
           "comments": ""
         },
         {
+          "headline": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
+          "url": "https://finance.yahoo.com/energy/articles/five-oil-stocks-watch-2027-230000872.html?.tsrc=rss",
+          "source": "yahoo",
+          "score": "",
+          "comments": ""
+        },
+        {
           "headline": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
           "url": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality?.tsrc=rss",
           "source": "yahoo",
@@ -753,50 +788,22 @@
           "comments": ""
         },
         {
-          "headline": "US Equity Markets End Lower After Higher Inflation Data",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-211649236.html?.tsrc=rss",
+          "headline": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "Australian Stock Market Today: ASX Futures Drop On Softer US CPI And Vol Spike",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210949151.html?.tsrc=rss",
+          "headline": "BC-Select Stock Indices",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223013983.html?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "Sticky Inflation and AI Buildout Fears Dominate the Market. Stocks Plunged.",
-          "url": "https://www.ibtimes.com/stocks-plunge-inflation-ai-investment-concerns-3810759?.tsrc=rss",
-          "source": "yahoo",
-          "score": "",
-          "comments": ""
-        },
-        {
-          "headline": "Economic Fears Stoke Vicious Selloff–and No Sector Is Safe",
-          "url": "https://finance.yahoo.com/m/e78388f0-2603-3130-a774-6506633811bf/economic-fears-stoke-vicious.html?.tsrc=rss",
-          "source": "yahoo",
-          "score": "",
-          "comments": ""
-        },
-        {
-          "headline": "Update: US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot for 2027, Nscale Datacenter Buildout Pauses",
-          "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-plunge-sticky-205648960.html?.tsrc=rss",
-          "source": "yahoo",
-          "score": "",
-          "comments": ""
-        },
-        {
-          "headline": "Sector Update: Energy Stocks Lower in Late Afternoon Trading",
-          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-lower-afternoon-205431462.html?.tsrc=rss",
-          "source": "yahoo",
-          "score": "",
-          "comments": ""
-        },
-        {
-          "headline": "US stocks tumble as investors bet on rate rises",
-          "url": "https://www.telegraph.co.uk/business/2026/12/10/us-stocks-tumble-as-investors-bet-on-rate-rises/?.tsrc=rss",
+          "headline": "Update: US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot, Third-Biggest Datacenter Buildout Halted",
+          "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-plunge-sticky-222700047.html?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
@@ -804,71 +811,71 @@
       ],
       "IT": [
         {
-          "headline": "Nvidia Stock Falls Anew After Disclosure Of Risks",
-          "url": "https://finance.yahoo.com/m/1f3f78c1-bbcf-3b99-ae32-5090e5dbe508/nvidia-stock-falls-anew-after.html?.tsrc=rss",
+          "headline": "Pinnacle West: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://www.fool.com/earnings/takeaways/2026/12/10/pinnacle-west-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
-          "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china?.tsrc=rss",
+          "headline": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
+          "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-market.html?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "Broadcom earnings analysis: questions answered and next catalysts",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-earnings-analysis-questions-answered-204654291.html?.tsrc=rss",
+          "headline": "Nvidia’s stock gives back its Huang bump entirely",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-gives-back-huang-005542582.html?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "Nvidia Slips as Delayed Filing Reveals Risk of Material Fines",
-          "url": "https://finance.yahoo.com/technology/articles/nvidia-slips-delayed-filing-reveals-204506696.html?.tsrc=rss",
+          "headline": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+          "url": "https://www.fool.com/investing/2026/12/10/warren-buffett-s-favorite-tech-stock-was-apple-here-s-what-berkshire-s-usd76-billion-stake-says-heading-into-2027/?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "Sector Update: Tech Stocks Drop Late Afternoon",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-drop-afternoon-204039302.html?.tsrc=rss",
+          "headline": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
+          "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "Nvidia Stock Is a Hair From Key $125 Floor as Huang Unveils New Export Policy",
-          "url": "https://finance.yahoo.com/m/9a09b129-f4ba-3028-8341-20cabe6244bb/nvidia-stock-is-a-hair-from.html?.tsrc=rss",
+          "headline": "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation",
+          "url": "https://beincrypto.com/dow-jones-worst-day-ai-funding-fears/?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "12-10-2026: Fed Hikes, AI Financing + Cyber Fears Drive 3% Weekly Slide",
-          "url": "https://finance.yahoo.com/video/12-10-2026-fed-hikes-203856561.html?.tsrc=rss",
+          "headline": "Nvidia Lost $1 Trillion Without Jensen Huang. Dave Ramsey Says Having No Succession Plan Is 'Doing Damage'",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-1-trillion-without-233006938.html?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy)",
-          "url": "https://www.fool.com/investing/2026/12/10/prediction-these-will-be-nvidias-and-anthropics-stock-prices-by-the-end-of-2027-hint-only-1-is-a-buy/?.tsrc=rss",
+          "headline": "Broadcom (AVGO) Stock Can Q4 Earnings Justify Its AI Valuation",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-q4-earnings-232300809.html?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
-          "url": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality?.tsrc=rss",
+          "headline": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.",
+          "url": "https://www.fool.com/investing/2026/12/10/the-road-ahead-for-ceo-jensen-huang-will-likely-be-a-roller-coaster-ride-here-s-what-a-usd7-000-investment-in-nvidia-stock-could-be-worth-in-1-year-according-to-wall-street/?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
         },
         {
-          "headline": "US Equity Markets End Lower After Higher Inflation Data",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-211649236.html?.tsrc=rss",
+          "headline": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/?.tsrc=rss",
           "source": "yahoo",
           "score": "",
           "comments": ""
